@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" fill="none">
+  <rect x="1" y="1" width="42" height="42" rx="8" fill="#131419" stroke="#2C2E38" stroke-width="1.5"/>
+  <line x1="7" y1="11" x2="37" y2="11" stroke="#D8FF4B" stroke-width="1.2" stroke-opacity="0.8"/>
+  <line x1="7" y1="33" x2="37" y2="33" stroke="#FF4D2E" stroke-width="1.2" stroke-opacity="0.8"/>
+  <path d="M10.5 33L19.5 11H24.5L33.5 33H28.8L22 16.2L15.2 33H10.5Z" fill="#F4F5F7"/>
+  <text x="56" y="25" fill="#F4F5F7" font-family="'Antilope Studio', sans-serif" font-size="18" font-weight="500" letter-spacing="2.5">ANTILOPE</text>
+  <text x="56" y="38" fill="#D8FF4B" font-family="'Tektonik Mono', monospace" font-size="9.5" letter-spacing="2">FOUNDRY // 60</text>
+</svg>

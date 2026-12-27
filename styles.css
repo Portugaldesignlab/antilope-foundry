@@ -25,12 +25,28 @@ html, body {
 }
 a { color: inherit; text-decoration: none; }
 
+/* Typography Insight-inspired Swiss specimen ruler & refined editorial tokens */
+.upm-ruler {
+  height: 5px;
+  width: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--c-sans) 0px, var(--c-sans) 2px,
+    transparent 2px, transparent 16px,
+    #2a2c36 16px, #2a2c36 17px,
+    transparent 17px, transparent 32px
+  );
+  opacity: 0.7;
+}
+
+.brand-logo { height: 38px; width: auto; display: block; }
+
 .topbar {
   position: sticky; top: 0; z-index: 40;
   display: flex; align-items: center; justify-content: space-between;
   padding: 14px 36px;
-  background: rgba(9, 9, 11, 0.90);
-  backdrop-filter: blur(14px);
+  background: rgba(9, 9, 11, 0.92);
+  backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border);
 }
 .brand { display: flex; align-items: baseline; gap: 10px; }
