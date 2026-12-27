@@ -1,0 +1,82 @@
+[
+  {
+    "id": "lux-01",
+    "img": "images/luxury/lux-01.jpg",
+    "brand": "AURELIA MAISON",
+    "sub": "BESPOKE MARBLE & BRASS",
+    "fontId": "aurelia-editorial",
+    "fontName": "Aurelia Editorial",
+    "tall": false,
+    "accent": "#e8c574"
+  },
+  {
+    "id": "lux-02",
+    "img": "images/luxury/lux-02.jpg",
+    "brand": "VALENTIN NOIR",
+    "sub": "SCULPTURAL BATHROOMS",
+    "fontId": "bodoni-ultra",
+    "fontName": "Bodoni Ultra",
+    "tall": true,
+    "accent": "#daba76"
+  },
+  {
+    "id": "lux-03",
+    "img": "images/luxury/lux-03.jpg",
+    "brand": "VERONA SALON",
+    "sub": "MODERN LIVING EDITIONS",
+    "fontId": "verona-contrast",
+    "fontName": "Verona Contrast",
+    "tall": false,
+    "accent": "#f4e8d0"
+  },
+  {
+    "id": "lux-04",
+    "img": "images/luxury/lux-04.jpg",
+    "brand": "ATELIER KRONA",
+    "sub": "ARCHITECTURAL HARDWARE",
+    "fontId": "krona-octa",
+    "fontName": "Krona Octa",
+    "tall": false,
+    "accent": "#ff4d2e"
+  },
+  {
+    "id": "lux-05",
+    "img": "images/luxury/lux-05.jpg",
+    "brand": "VESPERA CLUB",
+    "sub": "MID-CENTURY LOUNGE",
+    "fontId": "vespera-slab",
+    "fontName": "Vespera Slab",
+    "tall": false,
+    "accent": "#d8ff4b"
+  },
+  {
+    "id": "lux-06",
+    "img": "images/luxury/lux-06.jpg",
+    "brand": "DIDOT GALLERY",
+    "sub": "CURATED LIGHTING",
+    "fontId": "didot-razor",
+    "fontName": "Didot Razor",
+    "tall": false,
+    "accent": "#e8c574"
+  },
+  {
+    "id": "lux-07",
+    "img": "images/luxury/lux-07.jpg",
+    "brand": "SOLARIS LIVING",
+    "sub": "TRAVERTINE & OAK",
+    "fontId": "solaris-serif",
+    "fontName": "Solaris Serif",
+    "tall": false,
+    "accent": "#f8f0e0"
+  },
+  {
+    "id": "lux-08",
+    "img": "images/luxury/lux-08.jpg",
+    "brand": "ANTILOPE CASA",
+    "sub": "PRIVATE RESIDENCES",
+    "fontId": "antilope-studio",
+    "fontName": "Antilope Studio",
+    "tall": false,
+    "accent": "#d8ff4b"
+  }
+]

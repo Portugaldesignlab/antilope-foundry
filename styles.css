@@ -150,6 +150,38 @@ main { max-width: 1380px; margin: 0 auto; padding: 28px 28px 96px; }
 .id-meta strong { font-size: 13.5px; font-weight: 500; }
 .id-meta small { font-size: 11px; color: var(--muted); }
 
+/* Luxury Brands & Bespoke Furniture Bento Mosaic */
+.luxury-section { margin-top: 64px; padding-top: 44px; border-top: 1px solid var(--border); }
+.luxury-bento {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 220px;
+  gap: 14px;
+  margin-top: 18px;
+}
+.lux-tile {
+  position: relative; border-radius: 14px; overflow: hidden;
+  border: 1px solid var(--border); cursor: pointer;
+  background: #0d0e12;
+}
+.lux-tile.tall { grid-row: span 2; }
+.lux-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease; }
+.lux-tile:hover img { transform: scale(1.04); }
+.lux-tile:hover { border-color: var(--lux-acc, #e8c574); }
+.lux-badge {
+  position: absolute; top: 10px; right: 10px;
+  background: rgba(10, 10, 14, 0.85); color: var(--lux-acc, #e8c574);
+  border: 1px solid rgba(255,255,255,0.14); border-radius: 999px;
+  padding: 3px 9px; font-family: 'Tektonik Mono', monospace; font-size: 9.5px;
+}
+
+@media (max-width: 960px) {
+  .luxury-bento { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .luxury-bento { grid-template-columns: 1fr; }
+}
+
 /* Interactive Blank Slate Engine */
 .blank-slate-section { margin-top: 64px; padding-top: 44px; border-top: 1px solid var(--border); }
 .bs-workspace { display: grid; grid-template-columns: 320px 1fr; gap: 22px; margin-top: 18px; }

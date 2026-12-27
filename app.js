@@ -723,19 +723,50 @@ document.getElementById('bsExportBtn').addEventListener('click', () => {
   link.click();
 });
 
+// Luxury Brands & Furniture Bento Mosaic
+let LUXURY = [];
+
+function renderLuxury() {
+  const grid = document.getElementById('luxuryGrid');
+  if (!grid) return;
+  grid.innerHTML = '';
+  LUXURY.forEach(item => {
+    const tile = document.createElement('div');
+    tile.className = `lux-tile ${item.tall ? 'tall' : ''}`;
+    tile.style.setProperty('--lux-acc', item.accent);
+    tile.innerHTML = `
+      <img src="${item.img}" alt="${item.brand} — ${item.sub}" loading="lazy" />
+      <span class="lux-badge">${item.fontName}</span>
+    `;
+    tile.addEventListener('click', () => openBookletModal({
+      brand: item.brand,
+      sectorLabel: 'Luxury Furniture & Interiors',
+      medium: item.sub,
+      fontId: item.fontId,
+      fontName: item.fontName,
+      img: item.img,
+      accent: item.accent
+    }));
+    grid.appendChild(tile);
+  });
+}
+
 // Boot
 Promise.all([
   fetch('catalog.json').then(r => r.json()),
   fetch('identities.json').then(r => r.json()),
-  fetch('signs.json').then(r => r.json())
-]).then(([fontsData, idData, signsData]) => {
+  fetch('signs.json').then(r => r.json()),
+  fetch('luxury.json').then(r => r.json())
+]).then(([fontsData, idData, signsData, luxData]) => {
   FONTS = fontsData;
   IDENTITIES = idData;
   SIGNS = signsData;
+  LUXURY = luxData;
   injectFontFaces(FONTS);
   initPlayground();
   initBlankSlate();
   renderIdentities();
+  renderLuxury();
   renderCatalog();
   renderSigns();
   renderCart();
