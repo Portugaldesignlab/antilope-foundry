@@ -68,16 +68,20 @@ a { color: inherit; text-decoration: none; }
 main { max-width: 1380px; margin: 0 auto; padding: 28px 28px 96px; }
 .eyebrow { font-family: 'Tektonik Mono', monospace; font-size: 11px; letter-spacing: 0.16em; color: var(--muted); margin: 0 0 8px; }
 
-/* Hero Marketing Showcase */
+/* Hero Marketing Showcase — Uncropped 16:9 4K & Quiet Compact Overlay */
 .hero-banner-wrap {
-  position: relative; border-radius: 20px; overflow: hidden;
-  border: 1px solid var(--border); background: #0c0c10; min-height: 500px;
+  position: relative; border-radius: 18px; overflow: hidden;
+  border: 1px solid var(--border); background: #09090b;
+  aspect-ratio: 16 / 9; max-height: 760px; width: 100%;
 }
-.hero-banner-wrap > img { width: 100%; height: 520px; object-fit: cover; display: block; opacity: 0.94; transition: opacity 0.3s ease; }
+.hero-banner-wrap > img {
+  width: 100%; height: 100%; object-fit: contain; display: block;
+  opacity: 1; transition: opacity 0.3s ease;
+}
 .hero-overlay {
   position: absolute; inset: 0;
-  background: linear-gradient(90deg, rgba(9,9,11,0.92) 0%, rgba(9,9,11,0.58) 52%, rgba(9,9,11,0.14) 100%);
-  padding: 36px 42px; display: flex; flex-direction: column; justify-content: space-between;
+  background: linear-gradient(0deg, rgba(9,9,11,0.90) 0%, rgba(9,9,11,0.42) 26%, rgba(9,9,11,0.0) 56%);
+  padding: 22px 30px; display: flex; flex-direction: column; justify-content: flex-end; gap: 14px;
 }
 .hero-controls-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; }
 .hero-tabs {
@@ -98,20 +102,20 @@ main { max-width: 1380px; margin: 0 auto; padding: 28px 28px 96px; }
   backdrop-filter: blur(8px);
 }
 .hero-arrow:hover { border-color: var(--c-sans); color: var(--c-sans); }
+.hero-copy { max-width: 540px; }
 .hero-pill {
-  display: inline-block; font-family: 'Tektonik Mono', monospace; font-size: 11px;
-  letter-spacing: 0.14em; color: var(--c-sans); background: rgba(216,255,75,0.12);
-  border: 1px solid rgba(216,255,75,0.35); padding: 5px 12px; border-radius: 999px; margin-bottom: 14px;
+  display: inline-block; font-family: 'Tektonik Mono', monospace; font-size: 10px;
+  letter-spacing: 0.12em; color: var(--c-sans); background: rgba(9,9,11,0.78);
+  border: 1px solid rgba(216,255,75,0.35); padding: 3px 10px; border-radius: 999px; margin-bottom: 6px;
 }
-.hero-copy h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 52px); font-weight: 500; line-height: 1.06; max-width: 680px; }
-.hero-copy p { margin: 0 0 22px; color: #c7c7d2; max-width: 560px; font-size: 14px; }
-.hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero-copy h1 { margin: 0 0 5px; font-size: clamp(18px, 2vw, 24px); font-weight: 500; line-height: 1.15; }
+.hero-copy p { margin: 0 0 12px; color: #c7c7d2; font-size: 12px; line-height: 1.4; }
+.hero-ctas { display: flex; gap: 10px; flex-wrap: wrap; }
 .btn-free-outline {
   background: rgba(56, 229, 154, 0.12); color: var(--free);
   border: 1px solid rgba(56, 229, 154, 0.45); border-radius: 8px;
-  padding: 10px 16px; font-size: 12px; font-weight: 700; cursor: pointer;
+  padding: 9px 14px; font-size: 11.5px; font-weight: 700; cursor: pointer;
 }
-.hero-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
 .hero-tab {
   background: rgba(15,15,20,0.8); color: var(--muted); border: 1px solid var(--border);
   border-radius: 8px; padding: 8px 14px; font-size: 12px; cursor: pointer;
