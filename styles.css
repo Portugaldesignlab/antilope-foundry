@@ -117,6 +117,33 @@ main { max-width: 1380px; margin: 0 auto; padding: 28px 28px 96px; }
 .kpi strong { font-size: 20px; color: var(--c-sans); }
 .kpi span { font-size: 12px; color: var(--muted); }
 
+/* Editorial Magazine Catalogue & Case Studies */
+.cases-section { margin-top: 64px; }
+.case-note { font-family: 'Tektonik Mono', monospace; font-size: 11px; color: var(--muted); }
+.cases-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.case-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  overflow: hidden; display: flex; flex-direction: column;
+  border-bottom: 3px solid var(--card-accent, var(--c-sans));
+}
+.case-card[data-cat="sans"] { --card-accent: var(--c-sans); }
+.case-card[data-cat="serif"] { --card-accent: var(--c-serif); }
+.case-card[data-cat="industrial"] { --card-accent: var(--c-industrial); }
+.case-card[data-cat="alien"] { --card-accent: var(--c-alien); }
+.case-frame { position: relative; aspect-ratio: 16 / 9; background: #0a0a0c; overflow: hidden; }
+.case-frame img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease; }
+.case-card:hover .case-frame img { transform: scale(1.03); }
+.case-callout {
+  position: absolute; bottom: 12px; left: 12px;
+  background: rgba(10, 10, 14, 0.90); color: var(--card-accent);
+  border: 1px solid var(--card-accent); border-radius: 6px;
+  padding: 4px 10px; font-family: 'Tektonik Mono', monospace; font-size: 10px; letter-spacing: 0.08em;
+}
+.case-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.case-meta { font-family: 'Tektonik Mono', monospace; font-size: 10.5px; color: var(--muted); letter-spacing: 0.08em; }
+.case-body h3 { margin: 0; font-size: 18px; font-weight: 500; }
+.case-body p { margin: 0; font-size: 12.5px; color: var(--muted); flex: 1; }
+
 /* Type Lab */
 .playground-section { margin-top: 52px; }
 .section-head { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 16px; }

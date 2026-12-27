@@ -352,7 +352,7 @@ document.getElementById('kernToggleBtn').addEventListener('click', (e) => {
   demo.className = `kern-demo ${kernOn ? 'kern-on' : 'kern-off'}`;
 });
 
-document.querySelectorAll('.pair-btn').forEach(btn => {
+document.querySelectorAll('.pair-btn, .case-try-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     const fid = btn.dataset.font;
     if (FONTS.some(f => f.id === fid)) {
