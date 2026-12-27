@@ -1,27 +1,136 @@
 const HERO_SLIDES = [
   {
     img: 'images/hero-brand-1.jpg',
+    label: '01. Antilope Packaging',
     pill: 'CASE 01 // ANTILOPE STUDIO BRAND IDENTITY',
     title: 'PRECISION TYPE IN THE REAL WORLD',
-    sub: '60 original typeface families applied across luxury packaging, architectural stationery, and anodized hardware. Mac OTF + PC TTF + Web WOFF2.'
+    sub: '60 original typeface families applied across luxury packaging, architectural stationery, and anodized hardware.'
   },
   {
     img: 'images/hero-brand-2.jpg',
+    label: '02. Solaris & Krona',
     pill: 'CASE 02 // SOLARIS SERIF & KRONA OCTA',
     title: 'EDITORIAL BOOKS & ARCHITECTURAL SIGNAGE',
     sub: 'Debossed high-contrast serif book covers paired with 45-degree chamfered wayfinding plaques.'
   },
   {
     img: 'images/hero-brand-3.jpg',
+    label: '03. Sietch & Nebula',
     pill: 'CASE 03 // SIETCH, ORUUN & NEBULA',
     title: 'SCI-FI HARDWARE & ALIEN WORLD-BUILDING',
     sub: 'Titanium flight cases, monolith plaques, and woven mission patches using our original Dune-inspired & oblique typefaces.'
   },
   {
     img: 'images/hero-1.png',
+    label: '04. UPM Specimen',
     pill: 'SPECIMEN 04 // 1000 UPM TYPE SYSTEM',
     title: 'ENGINEERED FOR TYPOGRAPHERS',
-    sub: 'Every family calibrated with +8 optical overshoots, Pan-European Latin-1 accents, and Typography Insight benchmark kerning.'
+    sub: 'Every family calibrated with +8 optical overshoots, Pan-European Latin-1 accents, and benchmark kerning.'
+  },
+  {
+    img: 'images/cases/case-1.jpg',
+    label: '05. Antilope Cover',
+    pill: 'CASE 05 // ARCHITECTURAL MAGAZINE',
+    title: 'ANTILOPE ISSUE 09 MONOGRAPH',
+    sub: 'Brutalist concrete photography framed by wide geometric sans-serif mastheads and volt-lime spine.'
+  },
+  {
+    img: 'images/cases/case-2.jpg',
+    label: '06. Solaris Spread',
+    pill: 'CASE 06 // CULTURAL EDITORIAL',
+    title: 'SOLARIS 3-COLUMN EXHIBITION SPREAD',
+    sub: 'High-contrast architectural serif headlines paired with travertine photography and gold folio numbering.'
+  },
+  {
+    img: 'images/cases/case-3.jpg',
+    label: '07. Krona CAD',
+    pill: 'CASE 07 // HARDWARE CATALOGUE',
+    title: 'KRONA 1467 EXPLODED CAD SYSTEM',
+    sub: '45-degree chamfered display titles paired with vermilion callout frames and cyan monospaced spec tables.'
+  },
+  {
+    img: 'images/identities/id-04.jpg',
+    label: '08. Kunsthalle',
+    pill: 'CASE 08 // ARCHITECTURE FACADE',
+    title: 'KUNSTHALLE ZURICH PAVILION',
+    sub: 'Sharp 90-degree Pillar Grotesk signage designed for raw concrete museum exteriors.'
+  },
+  {
+    img: 'images/identities/id-05.jpg',
+    label: '09. Atelier Nord',
+    pill: 'CASE 09 // ARCHITECTURAL BLUEPRINT',
+    title: 'ATELIER NORD ELEVATION BLOCK',
+    sub: 'Wide technical Draftsman Mono engineered for architectural CAD drawings and section plates.'
+  },
+  {
+    img: 'images/identities/id-08.jpg',
+    label: '10. DXF Plotter',
+    pill: 'CASE 10 // CNC ENGINEERING',
+    title: 'DXF-PLOTTER 09 SPEC PLATE',
+    sub: 'Hairline monospaced precision lettering calibrated for laser-etched machinery and CNC plates.'
+  },
+  {
+    img: 'images/identities/id-09.jpg',
+    label: '11. Turbine MK-IV',
+    pill: 'CASE 11 // INDUSTRIAL SAFETY',
+    title: 'TURBINE MK-IV WARNING SYSTEM',
+    sub: 'Heavy Bunker Stencil built for high-visibility pressure valves, turbines, and hazard plates.'
+  },
+  {
+    img: 'images/identities/id-10.jpg',
+    label: '12. PCB Rev 4.2',
+    pill: 'CASE 12 // HARDWARE SILKSCREEN',
+    title: 'CIRCUIT MONO PCB SILKSCREEN',
+    sub: 'Bold rounded-capsule monospace optimized for crisp solder-mask printing on circuit boards.'
+  },
+  {
+    img: 'images/identities/id-12.jpg',
+    label: '13. Bauhaus Archiv',
+    pill: 'CASE 13 // SCREENPRINT POSTER',
+    title: 'BAUHAUS ARCHIV 2-COLOR PRINT',
+    sub: 'Pure geometric proportions set in Bauhaus Grid for limited-edition screenprint posters.'
+  },
+  {
+    img: 'images/identities/id-13.jpg',
+    label: '14. Vogue Atelier',
+    pill: 'CASE 14 // LUXURY DUSTJACKET',
+    title: 'DIDOT RAZOR FOIL MONOGRAPH',
+    sub: 'Extreme vertical editorial contrast designed for gold-foil hardcover fashion books.'
+  },
+  {
+    img: 'images/identities/id-14.jpg',
+    label: '15. Modura Vinyl',
+    pill: 'CASE 15 // 12-INCH VINYL LP',
+    title: 'MODURA RECORDS PRESSING',
+    sub: 'Heavy industrial Modura Grotesk paired with acid-lime record sleeve geometry.'
+  },
+  {
+    img: 'images/identities/id-17.jpg',
+    label: '16. Kinetix 60FPS',
+    pill: 'CASE 16 // MOTION GRAPHICS',
+    title: 'KINETIX BROADCAST TITLE CARD',
+    sub: 'Forward-leaning oblique sans engineered for 4K cinema sequences and kinetic UI.'
+  },
+  {
+    img: 'images/identities/id-18.jpg',
+    label: '17. Telemetry HUD',
+    pill: 'CASE 17 // AEROSPACE BROADCAST',
+    title: 'TELEMETRY LIVE ORBITAL FEED',
+    sub: 'Slanted aerospace monospace built for mission control lower-thirds and live data HUDs.'
+  },
+  {
+    img: 'images/identities/id-21.jpg',
+    label: '18. Forma Chair',
+    pill: 'CASE 18 // FURNITURE DESIGN',
+    title: 'FORMA CHAIR 01 SPEC TAG',
+    sub: 'Softened Swiss neo-grotesque crafted for bent-steel furniture hang tags and showrooms.'
+  },
+  {
+    img: 'images/identities/id-29.jpg',
+    label: '19. Synth Panel',
+    pill: 'CASE 19 // HARDWARE SYNTHESIZER',
+    title: 'MICROGRAMMA 52 CHASSIS',
+    sub: 'Ultra-wide 1952 squircle display for brushed aluminum audio hardware and studio gear.'
   }
 ];
 
@@ -40,23 +149,42 @@ let activeLicense = 'all';
 let searchQuery = '';
 let currentSlide = 0;
 
-// Hero Carousel
+// Hero Carousel (19 Running Showcases)
+function initHeroTabs() {
+  const container = document.getElementById('heroTabs');
+  container.innerHTML = HERO_SLIDES.map((s, i) => `
+    <button type="button" class="hero-tab ${i === 0 ? 'active' : ''}" data-slide="${i}">
+      <img src="${s.img}" alt="" loading="lazy" />
+      <span>${s.label}</span>
+    </button>
+  `).join('');
+}
+
 function setHeroSlide(idx) {
-  currentSlide = idx;
-  const s = HERO_SLIDES[idx];
+  currentSlide = (idx + HERO_SLIDES.length) % HERO_SLIDES.length;
+  const s = HERO_SLIDES[currentSlide];
   document.getElementById('heroSlideImg').src = s.img;
   document.getElementById('heroEyebrow').textContent = s.pill;
   document.getElementById('heroHeadline').textContent = s.title;
   document.getElementById('heroSub').textContent = s.sub;
-  document.querySelectorAll('.hero-tab').forEach((b, i) => b.classList.toggle('active', i === idx));
+  document.getElementById('heroCounter').textContent = `${String(currentSlide + 1).padStart(2, '0')} / ${HERO_SLIDES.length}`;
+  const tabs = document.querySelectorAll('.hero-tab');
+  tabs.forEach((b, i) => {
+    const active = i === currentSlide;
+    b.classList.toggle('active', active);
+    if (active) b.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+  });
 }
 
+initHeroTabs();
 document.getElementById('heroTabs').addEventListener('click', (e) => {
   const btn = e.target.closest('.hero-tab');
   if (btn) setHeroSlide(Number(btn.dataset.slide));
 });
+document.getElementById('heroPrev').addEventListener('click', () => setHeroSlide(currentSlide - 1));
+document.getElementById('heroNext').addEventListener('click', () => setHeroSlide(currentSlide + 1));
 
-setInterval(() => setHeroSlide((currentSlide + 1) % HERO_SLIDES.length), 6500);
+setInterval(() => setHeroSlide(currentSlide + 1), 5000);
 
 document.getElementById('heroFreeBtn').addEventListener('click', () => {
   activeLicense = 'free';
