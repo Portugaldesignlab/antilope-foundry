@@ -3,7 +3,7 @@
     "id": "lux-01",
     "img": "images/luxury/lux-01.jpg",
     "brand": "AURELIA MAISON",
-    "sub": "BESPOKE MARBLE & BRASS",
+    "sub": "MARBLE & BRASS DINING",
     "fontId": "aurelia-editorial",
     "fontName": "Aurelia Editorial",
     "tall": false,
@@ -17,21 +17,21 @@
     "fontId": "bodoni-ultra",
     "fontName": "Bodoni Ultra",
     "tall": true,
-    "accent": "#daba76"
+    "accent": "#e0be78"
   },
   {
     "id": "lux-03",
-    "img": "images/luxury/lux-03.jpg",
-    "brand": "VERONA SALON",
-    "sub": "MODERN LIVING EDITIONS",
-    "fontId": "verona-contrast",
-    "fontName": "Verona Contrast",
+    "img": "images/cases/case-2.jpg",
+    "brand": "SOLARIS GALLERY",
+    "sub": "TRAVERTINE & SCULPTURE",
+    "fontId": "solaris-serif",
+    "fontName": "Solaris Serif",
     "tall": false,
-    "accent": "#f4e8d0"
+    "accent": "#f8f0e0"
   },
   {
     "id": "lux-04",
-    "img": "images/luxury/lux-04.jpg",
+    "img": "images/hero-brand-2.jpg",
     "brand": "ATELIER KRONA",
     "sub": "ARCHITECTURAL HARDWARE",
     "fontId": "krona-octa",
@@ -51,32 +51,92 @@
   },
   {
     "id": "lux-06",
-    "img": "images/luxury/lux-06.jpg",
-    "brand": "DIDOT GALLERY",
-    "sub": "CURATED LIGHTING",
+    "img": "images/hero-brand-1.jpg",
+    "brand": "ANTILOPE CASA",
+    "sub": "PRIVATE RESIDENCES",
+    "fontId": "antilope-studio",
+    "fontName": "Antilope Studio",
+    "tall": true,
+    "accent": "#d8ff4b"
+  },
+  {
+    "id": "lux-07",
+    "img": "images/luxury/lux-07.jpg",
+    "brand": "DIDOT LUMIERE",
+    "sub": "FLUTED BRASS LIGHTING",
     "fontId": "didot-razor",
     "fontName": "Didot Razor",
     "tall": false,
     "accent": "#e8c574"
   },
   {
-    "id": "lux-07",
-    "img": "images/luxury/lux-07.jpg",
-    "brand": "SOLARIS LIVING",
-    "sub": "TRAVERTINE & OAK",
-    "fontId": "solaris-serif",
-    "fontName": "Solaris Serif",
-    "tall": false,
-    "accent": "#f8f0e0"
-  },
-  {
     "id": "lux-08",
     "img": "images/luxury/lux-08.jpg",
-    "brand": "ANTILOPE CASA",
-    "sub": "PRIVATE RESIDENCES",
-    "fontId": "antilope-studio",
-    "fontName": "Antilope Studio",
+    "brand": "VERONA SALON",
+    "sub": "MODERN LIVING EDITIONS",
+    "fontId": "verona-contrast",
+    "fontName": "Verona Contrast",
     "tall": false,
-    "accent": "#d8ff4b"
+    "accent": "#f4e8d0"
+  },
+  {
+    "id": "lux-09",
+    "img": "images/luxury/lux-09.jpg",
+    "brand": "GARAMOND SUITE",
+    "sub": "MILAN PAVILION",
+    "fontId": "garamond-studio",
+    "fontName": "Garamond Studio",
+    "tall": false,
+    "accent": "#e8c574"
+  },
+  {
+    "id": "lux-10",
+    "img": "images/cases/case-1.jpg",
+    "brand": "OBELISK STONE",
+    "sub": "MONOLITHIC TABLES",
+    "fontId": "obelisk-slab",
+    "fontName": "Obelisk Slab",
+    "tall": false,
+    "accent": "#f0e6d2"
+  },
+  {
+    "id": "lux-11",
+    "img": "images/luxury/lux-11.jpg",
+    "brand": "QUARTO ATELIER",
+    "sub": "ACOUSTIC TIMBER",
+    "fontId": "quarto-serif",
+    "fontName": "Quarto Serif",
+    "tall": false,
+    "accent": "#f6e0af"
+  },
+  {
+    "id": "lux-12",
+    "img": "images/luxury/lux-12.jpg",
+    "brand": "MONUMENT HAUS",
+    "sub": "GALLERY PLINTHS",
+    "fontId": "monument-slab",
+    "fontName": "Monument Slab",
+    "tall": false,
+    "accent": "#00e5ff"
+  },
+  {
+    "id": "lux-13",
+    "img": "images/luxury/lux-13.jpg",
+    "brand": "BASKERVILLE CO",
+    "sub": "TEXTILES & RUGS",
+    "fontId": "baskerville-neo",
+    "fontName": "Baskerville Neo",
+    "tall": false,
+    "accent": "#38e59a"
+  },
+  {
+    "id": "lux-14",
+    "img": "images/hero-brand-3.jpg",
+    "brand": "CHRONICLE LUX",
+    "sub": "BESPOKE CABINETRY",
+    "fontId": "chronicle-display",
+    "fontName": "Chronicle Display",
+    "tall": false,
+    "accent": "#c084fc"
   }
 ]
