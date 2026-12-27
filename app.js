@@ -412,16 +412,57 @@ document.getElementById('sectorBar').addEventListener('click', (e) => {
   renderIdentities();
 });
 
+// Signs, Warnings & Pictograms Section
+let SIGNS = [];
+let activeSignCat = 'all';
+
+function renderSigns() {
+  const grid = document.getElementById('signsGrid');
+  if (!grid) return;
+  grid.innerHTML = '';
+  const items = SIGNS.filter(s => activeSignCat === 'all' || s.cat === activeSignCat);
+  items.forEach(s => {
+    const card = document.createElement('div');
+    card.className = 'sign-card';
+    card.innerHTML = `
+      <div class="sign-preview">
+        <img src="${s.svg}" alt="${s.title}" loading="lazy" />
+      </div>
+      <div class="sign-body">
+        <span class="sign-code">${s.code} &bull; KEY "${s.key}"</span>
+        <strong>${s.title}</strong>
+        <div class="sign-dls">
+          <a class="sign-dl" href="${s.svg}" download="${s.id}.svg">SVG</a>
+          <a class="sign-dl" href="${s.png}" download="${s.id}.png">PNG</a>
+        </div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+document.getElementById('signFilterBar').addEventListener('click', (e) => {
+  const btn = e.target.closest('.sign-btn');
+  if (!btn) return;
+  document.querySelectorAll('.sign-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  activeSignCat = btn.dataset.scat;
+  renderSigns();
+});
+
 // Boot
 Promise.all([
   fetch('catalog.json').then(r => r.json()),
-  fetch('identities.json').then(r => r.json())
-]).then(([fontsData, idData]) => {
+  fetch('identities.json').then(r => r.json()),
+  fetch('signs.json').then(r => r.json())
+]).then(([fontsData, idData, signsData]) => {
   FONTS = fontsData;
   IDENTITIES = idData;
+  SIGNS = signsData;
   injectFontFaces(FONTS);
   initPlayground();
   renderIdentities();
   renderCatalog();
+  renderSigns();
   renderCart();
 });

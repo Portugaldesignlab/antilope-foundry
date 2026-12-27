@@ -1,0 +1,182 @@
+[
+  {
+    "id": "space-airlock",
+    "cat": "space",
+    "catLabel": "Space & Aerospace",
+    "title": "Airlock Pressurized",
+    "code": "SPC-01",
+    "key": "D",
+    "svg": "images/signs/space-airlock.svg",
+    "png": "images/signs/space-airlock.png"
+  },
+  {
+    "id": "space-orbit",
+    "cat": "space",
+    "catLabel": "Space & Aerospace",
+    "title": "Orbital Trajectory",
+    "code": "SPC-02",
+    "key": "D",
+    "svg": "images/signs/space-orbit.svg",
+    "png": "images/signs/space-orbit.png"
+  },
+  {
+    "id": "space-zerog",
+    "cat": "space",
+    "catLabel": "Space & Aerospace",
+    "title": "Zero-G Sector",
+    "code": "SPC-03",
+    "key": "F",
+    "svg": "images/signs/space-zerog.svg",
+    "png": "images/signs/space-zerog.png"
+  },
+  {
+    "id": "space-radiation",
+    "cat": "space",
+    "catLabel": "Space & Aerospace",
+    "title": "Solar Radiation",
+    "code": "SPC-04",
+    "key": "C",
+    "svg": "images/signs/space-radiation.svg",
+    "png": "images/signs/space-radiation.png"
+  },
+  {
+    "id": "space-docking",
+    "cat": "space",
+    "catLabel": "Space & Aerospace",
+    "title": "Docking Port A1",
+    "code": "SPC-05",
+    "key": "G",
+    "svg": "images/signs/space-docking.svg",
+    "png": "images/signs/space-docking.png"
+  },
+  {
+    "id": "space-telemetry",
+    "cat": "space",
+    "catLabel": "Space & Aerospace",
+    "title": "Telemetry Link",
+    "code": "SPC-06",
+    "key": "E",
+    "svg": "images/signs/space-telemetry.svg",
+    "png": "images/signs/space-telemetry.png"
+  },
+  {
+    "id": "road-transit",
+    "cat": "road",
+    "catLabel": "Road & Wayfinding",
+    "title": "Transit Corridor",
+    "code": "RD-01",
+    "key": "A",
+    "svg": "images/signs/road-transit.svg",
+    "png": "images/signs/road-transit.png"
+  },
+  {
+    "id": "road-turn",
+    "cat": "road",
+    "catLabel": "Road & Wayfinding",
+    "title": "Sector Right Turn",
+    "code": "RD-02",
+    "key": "B",
+    "svg": "images/signs/road-turn.svg",
+    "png": "images/signs/road-turn.png"
+  },
+  {
+    "id": "road-stop",
+    "cat": "road",
+    "catLabel": "Road & Wayfinding",
+    "title": "Restricted Entry",
+    "code": "RD-03",
+    "key": "H",
+    "svg": "images/signs/road-stop.svg",
+    "png": "images/signs/road-stop.png"
+  },
+  {
+    "id": "road-pedestrian",
+    "cat": "road",
+    "catLabel": "Road & Wayfinding",
+    "title": "Crosswalk Zone",
+    "code": "RD-04",
+    "key": "A",
+    "svg": "images/signs/road-pedestrian.svg",
+    "png": "images/signs/road-pedestrian.png"
+  },
+  {
+    "id": "road-exit",
+    "cat": "road",
+    "catLabel": "Road & Wayfinding",
+    "title": "Emergency Exit",
+    "code": "RD-05",
+    "key": "B",
+    "svg": "images/signs/road-exit.svg",
+    "png": "images/signs/road-exit.png"
+  },
+  {
+    "id": "road-hub",
+    "cat": "road",
+    "catLabel": "Road & Wayfinding",
+    "title": "Metro Hub 1467",
+    "code": "RD-06",
+    "key": "G",
+    "svg": "images/signs/road-hub.svg",
+    "png": "images/signs/road-hub.png"
+  },
+  {
+    "id": "warn-voltage",
+    "cat": "warning",
+    "catLabel": "Warning Packages",
+    "title": "High Voltage",
+    "code": "WRN-01",
+    "key": "E",
+    "svg": "images/signs/warn-voltage.svg",
+    "png": "images/signs/warn-voltage.png"
+  },
+  {
+    "id": "warn-hazard",
+    "cat": "warning",
+    "catLabel": "Warning Packages",
+    "title": "General Hazard",
+    "code": "WRN-02",
+    "key": "C",
+    "svg": "images/signs/warn-hazard.svg",
+    "png": "images/signs/warn-hazard.png"
+  },
+  {
+    "id": "warn-laser",
+    "cat": "warning",
+    "catLabel": "Warning Packages",
+    "title": "Laser Optics",
+    "code": "WRN-03",
+    "key": "F",
+    "svg": "images/signs/warn-laser.svg",
+    "png": "images/signs/warn-laser.png"
+  },
+  {
+    "id": "warn-cryo",
+    "cat": "warning",
+    "catLabel": "Warning Packages",
+    "title": "Cryogenic -196C",
+    "code": "WRN-04",
+    "key": "G",
+    "svg": "images/signs/warn-cryo.svg",
+    "png": "images/signs/warn-cryo.png"
+  },
+  {
+    "id": "warn-load",
+    "cat": "warning",
+    "catLabel": "Warning Packages",
+    "title": "Heavy Load Bay",
+    "code": "WRN-05",
+    "key": "C",
+    "svg": "images/signs/warn-load.svg",
+    "png": "images/signs/warn-load.png"
+  },
+  {
+    "id": "warn-ppe",
+    "cat": "warning",
+    "catLabel": "Warning Packages",
+    "title": "PPE Mandatory",
+    "code": "WRN-06",
+    "key": "D",
+    "svg": "images/signs/warn-ppe.svg",
+    "png": "images/signs/warn-ppe.png"
+  }
+]
