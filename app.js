@@ -320,6 +320,45 @@ document.getElementById('checkoutBtn').addEventListener('click', () => {
   renderCart();
 });
 
+// Knowledge & Anatomy Lab interactions
+const ANAT_INFO = {
+  cap: '<strong>Cap Height (700 UPM):</strong> Top boundary of flat uppercase letters (H, E, T). Round letters like O and C overshoot by +8 units so they look optically level.',
+  xh: '<strong>x-Height (500 UPM):</strong> Height of lowercase bodies (~71% of Cap Height). A tall x-height dramatically improves screen legibility at small sizes.',
+  base: '<strong>Baseline (0 UPM):</strong> The primary horizontal anchor where all characters rest. Descenders (g, j, p, q, y) extend down to -200 UPM.',
+  over: '<strong>Optical Overshoot (+8 UPM):</strong> Curved bowls (O, S, C) and pointed apexes extend slightly past Cap Height & Baseline so they do not appear smaller than flat stems.'
+};
+
+document.getElementById('anatomyPills').addEventListener('click', (e) => {
+  const btn = e.target.closest('.anat-btn');
+  if (!btn) return;
+  document.querySelectorAll('.anat-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const m = btn.dataset.metric;
+  document.getElementById('anatomyStage').dataset.active = m;
+  document.getElementById('anatomyExplain').innerHTML = ANAT_INFO[m];
+});
+
+let kernOn = true;
+document.getElementById('kernToggleBtn').addEventListener('click', (e) => {
+  kernOn = !kernOn;
+  e.target.textContent = `Toggle: Optical Kerning ${kernOn ? 'ON' : 'OFF'}`;
+  const demo = document.getElementById('kernDemo');
+  demo.className = `kern-demo ${kernOn ? 'kern-on' : 'kern-off'}`;
+});
+
+document.querySelectorAll('.pair-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const fid = btn.dataset.font;
+    if (FONTS.some(f => f.id === fid)) {
+      pgFont.value = fid;
+      updatePgWeights();
+      pgInput.textContent = btn.dataset.text;
+      applyPgStyles();
+      document.getElementById('playground').scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+});
+
 // Boot
 fetch('catalog.json')
   .then(r => r.json())

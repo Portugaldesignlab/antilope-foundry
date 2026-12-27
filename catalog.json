@@ -1283,5 +1283,255 @@
     ],
     "defaultWeight": 400,
     "downloadZip": null
+  },
+  {
+    "id": "futura-apex",
+    "name": "Futura Apex",
+    "slug": "Futura-Apex",
+    "category": "sans",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "FUTURA APEX 27",
+    "desc": "Pure 1927 geometric sans with sharp circular proportions and zero corner chamfer.",
+    "cover": "images/specimens/futura-apex.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/FuturaApex-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/FuturaApex-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Futura-Apex-Free.zip"
+  },
+  {
+    "id": "univers-grid",
+    "name": "Univers Grid",
+    "slug": "Univers-Grid",
+    "category": "sans",
+    "price": 42,
+    "license": "Commercial Studio",
+    "sample": "UNIVERS GRID 57",
+    "desc": "Modular Swiss neo-grotesque calibrated for multi-column editorial grids.",
+    "cover": "images/specimens/univers-grid.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/UniversGrid-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/UniversGrid-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "microgramma-wide",
+    "name": "Microgramma Wide",
+    "slug": "Microgramma-Wide",
+    "category": "industrial",
+    "price": 49,
+    "license": "Commercial Studio",
+    "sample": "MICROGRAMMA",
+    "desc": "Ultra-wide 1952 extended squircle display for aerospace & hardware panels.",
+    "cover": "images/specimens/microgramma-wide.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/MicrogrammaWide-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/MicrogrammaWide-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "eurostile-tech",
+    "name": "Eurostile Tech",
+    "slug": "Eurostile-Tech",
+    "category": "industrial",
+    "price": 0,
+    "license": "CC BY 4.0",
+    "sample": "EUROSTILE 1962",
+    "desc": "Classic rounded-square technical display free under Creative Commons.",
+    "cover": "images/specimens/eurostile-tech.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/EurostileTech-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/EurostileTech-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Eurostile-Tech-Free.zip"
+  },
+  {
+    "id": "baskerville-neo",
+    "name": "Baskerville Neo",
+    "slug": "Baskerville-Neo",
+    "category": "serif",
+    "price": 45,
+    "license": "Commercial Studio",
+    "sample": "BASKERVILLE",
+    "desc": "Transitional high-contrast serif with crisp vertical stress and sharp serifs.",
+    "cover": "images/specimens/baskerville-neo.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/BaskervilleNeo-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/BaskervilleNeo-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "bodoni-ultra",
+    "name": "Bodoni Ultra",
+    "slug": "Bodoni-Ultra",
+    "category": "serif",
+    "price": 55,
+    "license": "Commercial Studio",
+    "sample": "BODONI ULTRA",
+    "desc": "Extreme Didone contrast between thick vertical stems and hairline serifs.",
+    "cover": "images/specimens/bodoni-ultra.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/BodoniUltra-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/BodoniUltra-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "garamond-studio",
+    "name": "Garamond Studio",
+    "slug": "Garamond-Studio",
+    "category": "serif",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "GARAMOND 1540",
+    "desc": "Refined Old-Style editorial serif tuned for long-form print & web legibility.",
+    "cover": "images/specimens/garamond-studio.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/GaramondStudio-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/GaramondStudio-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Garamond-Studio-Free.zip"
+  },
+  {
+    "id": "clarendon-heavy",
+    "name": "Clarendon Heavy",
+    "slug": "Clarendon-Heavy",
+    "category": "serif",
+    "price": 49,
+    "license": "Commercial Studio",
+    "sample": "CLARENDON 1845",
+    "desc": "Bold 19th-century display slab serif for posters and signage.",
+    "cover": "images/specimens/clarendon-heavy.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/ClarendonHeavy-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/ClarendonHeavy-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "didone-hairline",
+    "name": "Didone Hairline",
+    "slug": "Didone-Hairline",
+    "category": "serif",
+    "price": 39,
+    "license": "Commercial Studio",
+    "sample": "DIDONE THIN",
+    "desc": "Ultra-light architectural hairline serif for luxury fashion mastheads.",
+    "cover": "images/specimens/didone-hairline.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/DidoneHairline-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/DidoneHairline-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "swiss-telemetry",
+    "name": "Swiss Telemetry",
+    "slug": "Swiss-Telemetry",
+    "category": "mono",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "CH // 09:42:18",
+    "desc": "Precision Swiss railway-clock monospace under SIL Open Font License.",
+    "cover": "images/specimens/swiss-telemetry.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/SwissTelemetry-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/SwissTelemetry-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Swiss-Telemetry-Free.zip"
   }
 ]

@@ -3,19 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ANTILOPE FOUNDRY — 50 Original Typefaces for Mac &amp; PC</title>
+  <title>ANTILOPE FOUNDRY — 60 Original Typefaces for Mac &amp; PC</title>
+  <meta name="description" content="60 original typeface families for Mac (OTF), Windows PC (TTF), and Web (WOFF2). Commercial studio fonts plus free Open Source (SIL OFL) and Creative Commons (CC BY) packs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://antilope-foundry-web.vercel.app/" />
+  <meta property="og:title" content="ANTILOPE FOUNDRY — 60 Original Typefaces for Mac & PC" />
+  <meta property="og:description" content="Architectural Sans, Technical Mono, Industrial Stencil, Editorial Serif, and Dune-inspired Alien Scripts. Test live in browser." />
+  <meta property="og:image" content="https://antilope-foundry-web.vercel.app/images/og/og-main-1200x630.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ANTILOPE FOUNDRY — 60 Original Typefaces for Mac & PC" />
+  <meta name="twitter:description" content="60 original typeface families for Mac, PC, and Web. Commercial & Free Open Source." />
+  <meta name="twitter:image" content="https://antilope-foundry-web.vercel.app/images/og/og-main-1200x630.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
       <span class="brand-mark">ANTILOPE</span>
-      <span class="brand-sub">FOUNDRY // 50</span>
+      <span class="brand-sub">FOUNDRY // 60</span>
     </div>
     <nav class="nav-links">
       <a href="#hero-ads">Showcase</a>
       <a href="#playground">Type Lab</a>
-      <a href="#catalog">50 Typefaces</a>
+      <a href="#catalog">60 Typefaces</a>
+      <a href="#knowledge">Type Knowledge</a>
       <a href="#licensing">Licensing</a>
     </nav>
     <button id="cartBtn" class="cart-btn" type="button">
@@ -35,7 +48,7 @@
             <h1 id="heroHeadline">PRECISION TYPE FOR TYPOGRAPHERS</h1>
             <p id="heroSub">50 original typeface families engineered with optical overshoots, Mac OTF + Windows PC TTF, and instant Web WOFF2 previews.</p>
             <div class="hero-ctas">
-              <a href="#catalog" class="btn-primary">Explore All 50 Fonts</a>
+              <a href="#catalog" class="btn-primary">Explore All 60 Fonts</a>
               <button id="heroFreeBtn" type="button" class="btn-free-outline">Browse Free Open Source (OFL / CC BY)</button>
             </div>
           </div>
@@ -48,7 +61,7 @@
       </div>
 
       <div class="kpi-strip">
-        <div class="kpi"><strong>50</strong><span>Original Families</span></div>
+        <div class="kpi"><strong>60</strong><span>Original Families</span></div>
         <div class="kpi"><strong>5</strong><span>Color-Coded Disciplines</span></div>
         <div class="kpi"><strong>OTF + TTF</strong><span>Mac &amp; Windows PC</span></div>
         <div class="kpi"><strong>OFL / CC / PRO</strong><span>Flexible Licensing</span></div>
@@ -73,7 +86,7 @@
       <div class="playground-panel">
         <div class="playground-controls">
           <label class="ctrl">
-            <span>Typeface (50 Families)</span>
+            <span>Typeface (60 Families)</span>
             <select id="pgFont"></select>
           </label>
           <label class="ctrl">
@@ -100,10 +113,10 @@
       <div class="catalog-head">
         <div>
           <p class="eyebrow">COLOR-CODED FOUNDRY CATALOG</p>
-          <h2>50 Original Typefaces</h2>
+          <h2>60 Original Typefaces</h2>
         </div>
         <div class="catalog-tools">
-          <input id="searchInput" class="search-input" type="search" placeholder="Search 50 fonts (e.g. Antilope, Mono, Serif, Dune)..." />
+          <input id="searchInput" class="search-input" type="search" placeholder="Search 60 fonts (e.g. Bodoni, Futura, Mono, Dune)..." />
           <div class="license-toggle" id="licenseToggle">
             <button type="button" class="lic-btn active" data-lic="all">All Licenses</button>
             <button type="button" class="lic-btn" data-lic="commercial">Commercial</button>
@@ -113,16 +126,75 @@
       </div>
 
       <div class="discipline-bar" id="disciplineBar">
-        <button type="button" class="disc-btn active" data-cat="all">All 50</button>
-        <button type="button" class="disc-btn cat-sans" data-cat="sans"><i class="dot"></i>Architectural Sans (10)</button>
-        <button type="button" class="disc-btn cat-mono" data-cat="mono"><i class="dot"></i>Technical Mono (10)</button>
-        <button type="button" class="disc-btn cat-industrial" data-cat="industrial"><i class="dot"></i>Industrial &amp; Stencil (10)</button>
-        <button type="button" class="disc-btn cat-serif" data-cat="serif"><i class="dot"></i>Editorial Serif (10)</button>
+        <button type="button" class="disc-btn active" data-cat="all">All 60</button>
+        <button type="button" class="disc-btn cat-sans" data-cat="sans"><i class="dot"></i>Architectural Sans (12)</button>
+        <button type="button" class="disc-btn cat-mono" data-cat="mono"><i class="dot"></i>Technical Mono (11)</button>
+        <button type="button" class="disc-btn cat-industrial" data-cat="industrial"><i class="dot"></i>Industrial &amp; Stencil (12)</button>
+        <button type="button" class="disc-btn cat-serif" data-cat="serif"><i class="dot"></i>Editorial Serif (15)</button>
         <button type="button" class="disc-btn cat-alien" data-cat="alien"><i class="dot"></i>Alien &amp; Sci-Fi (10)</button>
       </div>
 
-      <div id="resultCount" class="result-count">Showing 50 of 50 families</div>
+      <div id="resultCount" class="result-count">Showing 60 of 60 families</div>
       <div id="fontGrid" class="font-grid"></div>
+    </section>
+
+    <!-- Typography Knowledge & Anatomy Lab -->
+    <section id="knowledge" class="knowledge-section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">TYPOGRAPHY INSIGHT // FOUNDRY EDUCATION</p>
+          <h2>Typography Knowledge &amp; Anatomy Lab</h2>
+        </div>
+      </div>
+
+      <div class="knowledge-grid">
+        <div class="know-card">
+          <h3>1. The Coordinate System (1000 UPM)</h3>
+          <p class="know-sub">Click any metric to highlight it on the live specimen:</p>
+          <div class="anatomy-pills" id="anatomyPills">
+            <button type="button" class="anat-btn active" data-metric="cap">Cap Height (700)</button>
+            <button type="button" class="anat-btn" data-metric="xh">x-Height (500)</button>
+            <button type="button" class="anat-btn" data-metric="base">Baseline (0)</button>
+            <button type="button" class="anat-btn" data-metric="over">Overshoot (+8)</button>
+          </div>
+          <div class="anatomy-stage" id="anatomyStage" data-active="cap">
+            <div class="anat-line line-cap"><span>CAP 700</span></div>
+            <div class="anat-line line-xh"><span>x-H 500</span></div>
+            <div class="anat-line line-base"><span>BASE 0</span></div>
+            <div class="anat-word">Typo</div>
+          </div>
+          <p id="anatomyExplain" class="know-explain"><strong>Cap Height (700 UPM):</strong> Top boundary of flat uppercase letters (H, E, T). Round letters like O and C overshoot by +8 units so they look optically level.</p>
+        </div>
+
+        <div class="know-card">
+          <h3>2. Optical Kerning &amp; Tracking</h3>
+          <p class="know-sub">Why geometric pairs like <code>AV</code>, <code>To</code>, and <code>Wa</code> need optical spacing:</p>
+          <div class="kern-toggle">
+            <button type="button" id="kernToggleBtn" class="btn-ghost">Toggle: Optical Kerning ON</button>
+          </div>
+          <div id="kernDemo" class="kern-demo kern-on">Type  Away  Today  Avenue</div>
+          <p class="know-explain">Use tight negative tracking (<code>-0.02em</code> to <code>-0.04em</code>) for large display headlines, and open tracking (<code>+0.04em</code> to <code>+0.12em</code>) for small all-caps labels and technical monospaced UI.</p>
+        </div>
+
+        <div class="know-card">
+          <h3>3. Typographer Pairing Recipes</h3>
+          <p class="know-sub">Click any pairing to load the headline font directly into the Type Lab above:</p>
+          <div class="pairing-list">
+            <button type="button" class="pair-btn" data-font="bodoni-ultra" data-text="ATELIER VOGUE 2026">
+              <strong>Editorial + Tech:</strong> Bodoni Ultra + Swiss Telemetry
+            </button>
+            <button type="button" class="pair-btn" data-font="antilope-studio" data-text="ANTILOPE ARCHITECT">
+              <strong>Swiss Studio:</strong> Antilope Studio + Tektonik Mono
+            </button>
+            <button type="button" class="pair-btn" data-font="krona-octa" data-text="SECTOR 1467">
+              <strong>Wayfinding:</strong> Krona Octa + Axiom Condensed
+            </button>
+            <button type="button" class="pair-btn" data-font="sietch-script" data-text="ARRAKIS 10191">
+              <strong>Sci-Fi Worldbuilding:</strong> Sietch Script + Nebula Oblique
+            </button>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Licensing Matrix -->
@@ -185,7 +257,7 @@
   </aside>
 
   <footer class="footer">
-    <span>&copy; 2026 Antilope Foundry &mdash; 50 Original Typefaces for Mac &amp; PC</span>
+    <span>&copy; 2026 Antilope Foundry &mdash; 60 Original Typefaces for Mac &amp; PC</span>
     <span>Free fonts: SIL OFL 1.1 &amp; CC BY 4.0 &bull; Commercial fonts: Licensed checkout only</span>
   </footer>
 
