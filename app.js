@@ -386,19 +386,7 @@ function renderIdentities() {
         <small>${item.medium}</small>
       </div>
     `;
-    card.addEventListener('click', () => {
-      document.getElementById('heroSlideImg').src = item.img;
-      document.getElementById('heroEyebrow').textContent = `${item.sectorLabel.toUpperCase()} // ${item.fontName.toUpperCase()}`;
-      document.getElementById('heroHeadline').textContent = item.brand.toUpperCase();
-      document.getElementById('heroSub').textContent = `Applied on ${item.medium} using ${item.fontName} (Mac OTF + Windows PC TTF + Web WOFF2).`;
-      if (FONTS.some(f => f.id === item.fontId)) {
-        pgFont.value = item.fontId;
-        updatePgWeights();
-        pgInput.textContent = item.brand.toUpperCase();
-        applyPgStyles();
-      }
-      document.getElementById('hero-ads').scrollIntoView({ behavior: 'smooth' });
-    });
+    card.addEventListener('click', () => openBookletModal(item));
     grid.appendChild(card);
   });
 }
@@ -450,6 +438,163 @@ document.getElementById('signFilterBar').addEventListener('click', (e) => {
   renderSigns();
 });
 
+// Full Brand Identity Booklet Modal (Bleu / Pepsi / Mastercard Style)
+const bookletModal = document.getElementById('bookletModal');
+let currentBookletItem = null;
+
+function openBookletModal(item) {
+  currentBookletItem = item;
+  const fontObj = FONTS.find(f => f.id === item.fontId) || FONTS[0];
+  document.getElementById('bkSector').textContent = `${item.sectorLabel.toUpperCase()} // COMPLETE BRAND IDENTITY SYSTEM`;
+  document.getElementById('bkTitle').textContent = `${item.brand} — Identity Booklet`;
+  const acc = item.accent || '#D8FF4B';
+
+  document.getElementById('bookletBody').innerHTML = `
+    <div class="bk-grid-2">
+      <div class="bk-panel" style="display:flex;flex-direction:column;justify-content:space-between;">
+        <h4>01 // Primary Wordmark &amp; Brandmark</h4>
+        <div class="bk-hero-word" style="font-family:'${fontObj.name}'; color:${acc};">${item.brand.toUpperCase()}</div>
+        <div style="font-family:'Tektonik Mono',monospace;font-size:12px;color:#9898a6;">
+          MEDIUM: ${item.medium.toUpperCase()} &bull; FONT: ${fontObj.name.toUpperCase()}
+        </div>
+      </div>
+      <div class="bk-panel" style="padding:0;overflow:hidden;">
+        <img src="${item.img}" alt="${item.brand}" style="width:100%;height:100%;object-fit:cover;display:block;" />
+      </div>
+    </div>
+
+    <div class="bk-grid-2">
+      <div class="bk-panel">
+        <h4>02 // Color System &amp; Tonal Palette</h4>
+        <div class="bk-swatches">
+          <div class="bk-swatch"><div class="bk-swatch-top" style="background:${acc};"></div><div class="bk-swatch-bot">Primary<br>${acc}</div></div>
+          <div class="bk-swatch"><div class="bk-swatch-top" style="background:#0B0C10;"></div><div class="bk-swatch-bot">Obsidian<br>#0B0C10</div></div>
+          <div class="bk-swatch"><div class="bk-swatch-top" style="background:#F2EDE2;"></div><div class="bk-swatch-bot">Warm Cream<br>#F2EDE2</div></div>
+          <div class="bk-swatch"><div class="bk-swatch-top" style="background:#262830;"></div><div class="bk-swatch-bot">Slate Grid<br>#262830</div></div>
+        </div>
+      </div>
+      <div class="bk-panel">
+        <h4>03 // Typography System (${fontObj.name})</h4>
+        <div style="display:flex;align-items:baseline;gap:16px;margin-bottom:10px;">
+          <span style="font-family:'${fontObj.name}';font-size:52px;line-height:1;">Aa</span>
+          <span style="font-size:12px;color:#9898a6;">Weights: ${fontObj.weights.map(w => w.label).join(', ')}</span>
+        </div>
+        <div class="bk-glyph-strip" style="font-family:'${fontObj.name}';">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</div>
+      </div>
+    </div>
+
+    <div class="bk-panel">
+      <h4>04 // Brand Applications &amp; Mockups</h4>
+      <div class="bk-grid-3">
+        <div class="bk-app-box" style="background:#111216;color:#f4f5f7;">
+          <span class="bk-app-tag">BUSINESS CARD</span>
+          <div style="font-family:'${fontObj.name}';font-size:22px;color:${acc};">${item.brand.toUpperCase()}</div>
+          <span class="bk-app-tag">${item.sectorLabel.toUpperCase()} // STUDIO</span>
+        </div>
+        <div class="bk-app-box" style="background:#F2EDE2;color:#18130E;">
+          <span class="bk-app-tag">PACKAGING &amp; PRINT</span>
+          <div style="font-family:'${fontObj.name}';font-size:24px;">${item.brand.toUpperCase()}</div>
+          <span class="bk-app-tag">EDITION 2026</span>
+        </div>
+        <div class="bk-app-box" style="background:linear-gradient(135deg,#0B0C10,#1A1C26);color:#fff;border-color:${acc};">
+          <span class="bk-app-tag" style="color:${acc};">OOH BILLBOARD / MOTION</span>
+          <div style="font-family:'${fontObj.name}';font-size:22px;">${item.brand.toUpperCase()}</div>
+          <span class="bk-app-tag">MAC OTF + PC TTF</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bk-panel">
+      <h4>05 // Iconography &amp; Grid System (Antilope Signs)</h4>
+      <div style="font-family:'Antilope Signs';font-size:32px;letter-spacing:16px;color:${acc};">ABCDEFGH</div>
+    </div>
+  `;
+  bookletModal.classList.remove('hidden');
+}
+
+document.getElementById('closeBookletModal').addEventListener('click', () => bookletModal.classList.add('hidden'));
+document.getElementById('bookletBackdrop').addEventListener('click', () => bookletModal.classList.add('hidden'));
+document.getElementById('bkLoadLabBtn').addEventListener('click', () => {
+  if (!currentBookletItem) return;
+  if (FONTS.some(f => f.id === currentBookletItem.fontId)) {
+    pgFont.value = currentBookletItem.fontId;
+    updatePgWeights();
+    pgInput.textContent = currentBookletItem.brand.toUpperCase();
+    applyPgStyles();
+  }
+  bookletModal.classList.add('hidden');
+  document.getElementById('playground').scrollIntoView({ behavior: 'smooth' });
+});
+
+// Interactive Blank Slate Engine
+const bsTemplate = document.getElementById('bsTemplate');
+const bsFont = document.getElementById('bsFont');
+const bsTitleInput = document.getElementById('bsTitleInput');
+const bsSubInput = document.getElementById('bsSubInput');
+const bsFinish = document.getElementById('bsFinish');
+const bsSize = document.getElementById('bsSize');
+const bsSizeVal = document.getElementById('bsSizeVal');
+const bsCanvasPreview = document.getElementById('bsCanvasPreview');
+const bsLiveTitle = document.getElementById('bsLiveTitle');
+const bsLiveSub = document.getElementById('bsLiveSub');
+
+function initBlankSlate() {
+  bsFont.innerHTML = '';
+  FONTS.forEach(f => {
+    const opt = document.createElement('option');
+    opt.value = f.id;
+    opt.textContent = f.name;
+    bsFont.appendChild(opt);
+  });
+  updateBlankSlate();
+  [bsTemplate, bsFont, bsFinish].forEach(el => el.addEventListener('change', updateBlankSlate));
+  [bsTitleInput, bsSubInput, bsSize].forEach(el => el.addEventListener('input', updateBlankSlate));
+}
+
+function updateBlankSlate() {
+  const f = FONTS.find(x => x.id === bsFont.value) || FONTS[0];
+  bsCanvasPreview.className = `bs-stage bs-tpl-${bsTemplate.value} bs-fin-${bsFinish.value}`;
+  bsLiveTitle.style.fontFamily = `'${f.name}', sans-serif`;
+  bsLiveTitle.style.fontWeight = f.defaultWeight;
+  bsLiveTitle.style.fontSize = `${bsSize.value}px`;
+  bsSizeVal.textContent = `${bsSize.value}px`;
+  bsLiveTitle.textContent = bsTitleInput.value || 'ANTILOPE';
+  bsLiveSub.textContent = bsSubInput.value || '';
+}
+
+document.getElementById('bsExportBtn').addEventListener('click', () => {
+  const c = document.createElement('canvas');
+  c.width = 1600;
+  c.height = 1000;
+  const ctx = c.getContext('2d');
+  const finColors = {
+    obsidian: ['#121318', '#F4F5F7'],
+    cream: ['#EFE9DC', '#1A1510'],
+    volt: ['#0E0F13', '#D8FF4B'],
+    gold: ['#1A120B', '#E8C574'],
+    blueprint: ['#091B2E', '#00E5FF']
+  };
+  const [bg, fg] = finColors[bsFinish.value] || finColors.obsidian;
+  ctx.fillStyle = '#0B0C10';
+  ctx.fillRect(0, 0, c.width, c.height);
+  ctx.fillStyle = bg;
+  ctx.fillRect(280, 140, 1040, 720);
+  ctx.strokeStyle = fg;
+  ctx.lineWidth = 3;
+  ctx.strokeRect(280, 140, 1040, 720);
+  const f = FONTS.find(x => x.id === bsFont.value) || FONTS[0];
+  ctx.fillStyle = fg;
+  ctx.textAlign = 'center';
+  ctx.font = `${f.defaultWeight} ${Number(bsSize.value) * 2}px '${f.name}', sans-serif`;
+  ctx.fillText(bsLiveTitle.textContent, 800, 500);
+  ctx.font = `400 28px 'Tektonik Mono', monospace`;
+  ctx.fillText(bsLiveSub.textContent, 800, 590);
+  const link = document.createElement('a');
+  link.download = `blank-slate-${bsTemplate.value}-${f.id}.png`;
+  link.href = c.toDataURL('image/png');
+  link.click();
+});
+
 // Boot
 Promise.all([
   fetch('catalog.json').then(r => r.json()),
@@ -461,6 +606,7 @@ Promise.all([
   SIGNS = signsData;
   injectFontFaces(FONTS);
   initPlayground();
+  initBlankSlate();
   renderIdentities();
   renderCatalog();
   renderSigns();

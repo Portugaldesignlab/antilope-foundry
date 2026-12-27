@@ -29,11 +29,11 @@
     </a>
     <nav class="nav-links">
       <a href="#hero-ads">Showcase</a>
+      <a href="#blank-slate">Blank Slate</a>
       <a href="#case-studies">Case Studies</a>
       <a href="#playground">Type Lab</a>
       <a href="#catalog">60 Typefaces</a>
-      <a href="#signs">Signs &amp; Warnings</a>
-      <a href="#knowledge">Type Knowledge</a>
+      <a href="#signs">Signs</a>
       <a href="#licensing">Licensing</a>
     </nav>
     <button id="cartBtn" class="cart-btn" type="button">
@@ -103,6 +103,73 @@
           </div>
         </div>
         <div id="identityGrid" class="identity-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Blank Slate Engine (Inspired by Gestalten's Blank Slate) -->
+    <section id="blank-slate" class="blank-slate-section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">BLANK SLATE ENGINE // PHOTOGRAPHIC &amp; OBJECT TEMPLATES</p>
+          <h2>Interactive Blank Slate Studio</h2>
+        </div>
+        <button id="bsExportBtn" type="button" class="btn-primary">Export Mockup (.PNG)</button>
+      </div>
+
+      <div class="bs-workspace">
+        <div class="bs-controls">
+          <label class="ctrl">
+            <span>Blank Slate Template</span>
+            <select id="bsTemplate">
+              <option value="book">01. Hardcover Art Book</option>
+              <option value="poster">02. Gallery Framed Poster</option>
+              <option value="sign">03. Architectural Wall Plaque</option>
+              <option value="box">04. Luxury Packaging Box</option>
+              <option value="card">05. Heavy-Stock Business Card</option>
+              <option value="vinyl">06. 12-Inch Vinyl LP Sleeve</option>
+              <option value="tote">07. Canvas Studio Tote Bag</option>
+              <option value="billboard">08. Urban OOH Billboard</option>
+            </select>
+          </label>
+          <label class="ctrl">
+            <span>Apply Typeface (60 Families)</span>
+            <select id="bsFont"></select>
+          </label>
+          <label class="ctrl">
+            <span>Headline Text</span>
+            <input id="bsTitleInput" class="bs-text-input" type="text" value="ANTILOPE" />
+          </label>
+          <label class="ctrl">
+            <span>Subhead / Tagline</span>
+            <input id="bsSubInput" class="bs-text-input" type="text" value="STUDIO &amp; FOUNDRY // 2026" />
+          </label>
+          <label class="ctrl">
+            <span>Material &amp; Ink Finish</span>
+            <select id="bsFinish">
+              <option value="obsidian">Matte Obsidian + White Ink</option>
+              <option value="cream">Warm Linen Cream + Espresso Ink</option>
+              <option value="volt">Basalt Black + Electric Volt</option>
+              <option value="gold">Deep Espresso + Gold Foil</option>
+              <option value="blueprint">Blueprint Navy + Cyan Ink</option>
+            </select>
+          </label>
+          <label class="ctrl">
+            <span>Type Scale <strong id="bsSizeVal">56px</strong></span>
+            <input id="bsSize" type="range" min="24" max="96" value="56" />
+          </label>
+        </div>
+
+        <div class="bs-stage-wrap">
+          <div id="bsCanvasPreview" class="bs-stage bs-tpl-book bs-fin-obsidian">
+            <div class="bs-object">
+              <div class="bs-object-inner">
+                <span class="bs-kicker">ANTILOPE FOUNDRY TEMPLATE</span>
+                <div id="bsLiveTitle" class="bs-live-title">ANTILOPE</div>
+                <div id="bsLiveSub" class="bs-live-sub">STUDIO &amp; FOUNDRY // 2026</div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -340,6 +407,24 @@
       </div>
     </section>
   </main>
+
+  <!-- Full Brand Identity Booklet Modal (Bleu / Pepsi / Mastercard System Style) -->
+  <div id="bookletModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="bookletBackdrop"></div>
+    <div class="modal-card booklet-modal-card">
+      <div class="modal-header">
+        <div>
+          <span id="bkSector" class="eyebrow">BRAND IDENTITY SYSTEM</span>
+          <h3 id="bkTitle">Antilope Studio — Brand Booklet</h3>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button id="bkLoadLabBtn" type="button" class="btn-primary">Load in Type Lab</button>
+          <button id="closeBookletModal" class="icon-btn" type="button">&times;</button>
+        </div>
+      </div>
+      <div id="bookletBody" class="booklet-body"></div>
+    </div>
+  </div>
 
   <!-- Glyph Inspector Modal -->
   <div id="glyphModal" class="modal hidden" role="dialog" aria-modal="true">
