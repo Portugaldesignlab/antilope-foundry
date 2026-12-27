@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANTILOPE FOUNDRY — Original Typefaces for Mac &amp; PC</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-obsidian">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">ANTILOPE</span>
+      <span class="brand-sub">FOUNDRY</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#playground">Live Tester</a>
+      <a href="#catalog">Typefaces</a>
+      <a href="#licensing">Licensing</a>
+    </nav>
+    <button id="cartBtn" class="cart-btn" type="button">
+      <span>Cart</span>
+      <span id="cartCount" class="cart-badge">0</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Hero + Interactive Playground -->
+    <section id="playground" class="hero">
+      <div class="hero-header">
+        <p class="eyebrow">MAC &amp; WINDOWS PC &bull; OTF + TTF + WOFF2</p>
+        <h1 class="hero-title">ARCHITECTURAL, SCI-FI &amp; ALIEN TYPEFACES</h1>
+        <p class="hero-desc">
+          Commercial studio families and free Open Source / Creative Commons typefaces.
+          Test every weight live below before you license or download.
+        </p>
+      </div>
+
+      <div class="playground-panel">
+        <div class="playground-controls">
+          <label class="ctrl">
+            <span>Typeface</span>
+            <select id="pgFont"></select>
+          </label>
+          <label class="ctrl">
+            <span>Weight</span>
+            <select id="pgWeight"></select>
+          </label>
+          <label class="ctrl">
+            <span>Size <strong id="pgSizeVal">76px</strong></span>
+            <input id="pgSize" type="range" min="28" max="140" value="76" />
+          </label>
+          <label class="ctrl">
+            <span>Tracking <strong id="pgTrackVal">0.04em</strong></span>
+            <input id="pgTrack" type="range" min="-6" max="25" value="4" />
+          </label>
+          <div class="ctrl">
+            <span>Surface</span>
+            <div class="surface-pills" id="surfacePills">
+              <button type="button" data-surface="obsidian" class="active">Obsidian</button>
+              <button type="button" data-surface="paper">Paper</button>
+              <button type="button" data-surface="spice">Arrakis</button>
+              <button type="button" data-surface="acid">Utility</button>
+            </div>
+          </div>
+        </div>
+        <div id="pgStage" class="playground-stage surface-obsidian">
+          <div id="pgInput" class="pg-editable" contenteditable="true" spellcheck="false">ANTILOPE STUDIO 2026</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog -->
+    <section id="catalog" class="catalog">
+      <div class="catalog-head">
+        <div>
+          <p class="eyebrow">CATALOG &bull; 9 ORIGINAL FAMILIES</p>
+          <h2>Typeface Collection</h2>
+        </div>
+        <div class="filter-bar" id="filterBar">
+          <button type="button" class="filter-btn active" data-filter="all">All (6)</button>
+          <button type="button" class="filter-btn" data-filter="commercial">Commercial</button>
+          <button type="button" class="filter-btn" data-filter="free">Free (OFL &amp; CC BY)</button>
+          <button type="button" class="filter-btn" data-filter="alien">Alien / Sci-Fi</button>
+        </div>
+      </div>
+
+      <div id="fontGrid" class="font-grid"></div>
+    </section>
+
+    <!-- Licensing Matrix -->
+    <section id="licensing" class="licensing">
+      <p class="eyebrow">LICENSING &amp; FORMATS</p>
+      <h2>Mac, Windows PC &amp; Web Ready</h2>
+      <div class="license-grid">
+        <div class="lic-card">
+          <h3>Commercial Studio</h3>
+          <p>Includes OTF (Mac) &amp; TTF (Windows PC). Licensed for commercial branding, posters, products, and client work. Download delivered upon checkout.</p>
+        </div>
+        <div class="lic-card">
+          <h3>SIL Open Font License 1.1</h3>
+          <p>Free for personal and commercial use, study, and redistribution. Instant `.ZIP` download directly from the catalog.</p>
+        </div>
+        <div class="lic-card">
+          <h3>Creative Commons CC BY 4.0</h3>
+          <p>Free to share and adapt for personal or commercial work with attribution to Antilope Foundry. Instant `.ZIP` download directly from the catalog.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Glyph Inspector Modal -->
+  <div id="glyphModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="glyphBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">Glyph Inspector</h3>
+          <p id="modalSub" class="modal-sub"></p>
+        </div>
+        <button id="closeGlyphModal" class="icon-btn" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="glyph-zoom" id="glyphZoom">A</div>
+        <div class="glyph-cells" id="glyphCells"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-over Cart Drawer -->
+  <aside id="cartDrawer" class="drawer hidden" aria-label="Shopping Cart">
+    <div class="drawer-backdrop" id="cartBackdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h3>Commercial License Cart</h3>
+        <button id="closeCart" class="icon-btn" type="button">&times;</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="drawer-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cartTotal">&euro;0</strong>
+        </div>
+        <button id="checkoutBtn" class="btn-primary full" type="button">Complete Commercial Order</button>
+        <p id="checkoutMsg" class="checkout-msg hidden"></p>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <span>&copy; 2026 Antilope Foundry &mdash; Original Typefaces for Mac &amp; PC</span>
+    <span>Free fonts under SIL OFL 1.1 &amp; CC BY 4.0 &bull; Commercial fonts gated by license purchase</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
