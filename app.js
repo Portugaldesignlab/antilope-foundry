@@ -294,6 +294,7 @@ function renderCatalog() {
       <div class="card-cover">
         <img src="${font.cover}" alt="${font.name} specimen" loading="lazy" />
         <span class="badge ${badgeClass}">${badgeText}</span>
+        <span class="hover-affordance">&#x2922; Inspect Specimen</span>
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -331,6 +332,19 @@ function renderCatalog() {
     });
 
     card.querySelector('.inspect-btn').addEventListener('click', () => openGlyphModal(font));
+    card.querySelector('.card-cover').addEventListener('click', () => openFullImageViewer({
+      img: font.cover,
+      meta: `${font.category.toUpperCase()} // ${font.license}`,
+      title: `${font.name} — Specimen Poster`,
+      desc: font.desc,
+      specs: [
+        { k: 'WEIGHTS', v: font.weights.map(w => w.label).join(', ') },
+        { k: 'FORMATS', v: 'Mac OTF + Windows PC TTF + Web WOFF2' },
+        { k: 'AVAILABILITY', v: font.price === 0 ? 'Free Download (.ZIP)' : `Commercial License — From €${font.price}` }
+      ],
+      fontId: font.id,
+      sample: font.sample
+    }));
 
     const addBtn = card.querySelector('.add-cart-btn');
     if (addBtn) {
@@ -508,6 +522,7 @@ function renderIdentities() {
     card.style.setProperty('--id-acc', item.accent);
     card.innerHTML = `
       <img src="${item.img}" alt="${item.brand} — ${item.medium}" loading="lazy" />
+      <span class="hover-affordance">&#x2922; Open Booklet</span>
       <div class="id-meta">
         <span class="id-sector">${item.sectorLabel} &bull; ${item.fontName}</span>
         <strong>${item.brand}</strong>
@@ -737,6 +752,7 @@ function renderLuxury() {
     tile.innerHTML = `
       <img src="${item.img}" alt="${item.brand} — ${item.sub}" loading="lazy" />
       <span class="lux-badge">${item.fontName}</span>
+      <span class="hover-affordance">&#x2922; Open Booklet</span>
     `;
     tile.addEventListener('click', () => openBookletModal({
       brand: item.brand,
@@ -750,6 +766,121 @@ function renderLuxury() {
     grid.appendChild(tile);
   });
 }
+
+// Full-Page Magazine & Specimen Lightbox Reader
+const CASE_STUDIES = [
+  {
+    img: 'images/cases/case-1.jpg',
+    meta: 'ISSUE 09 // ARCHITECTURAL MONOGRAPH',
+    title: 'Antilope Brutalist Cover',
+    desc: 'Wide geometric sans-serif masthead with crossbar-less A paired with Swiss 700 UPM registration callouts and a volt-lime spine.',
+    specs: [
+      { k: 'PRIMARY TYPEFACE', v: 'Antilope Studio (Medium / Bold)' },
+      { k: 'GRID & SYSTEM', v: '700 UPM Swiss Registration Grid' },
+      { k: 'COLOR ACCENT', v: 'Electric Volt (#D8FF4B) on Basalt' }
+    ],
+    fontId: 'antilope-studio',
+    sample: 'ANTILOPE ISSUE 09'
+  },
+  {
+    img: 'images/cases/case-2.jpg',
+    meta: 'FOLIO 42 // CULTURAL EDITORIAL',
+    title: 'Solaris Exhibition Spread',
+    desc: 'High-contrast architectural serif headline across a 3-column Swiss grid with framed pull-quote callouts on warm travertine.',
+    specs: [
+      { k: 'PRIMARY TYPEFACE', v: 'Solaris Serif (Free SIL OFL 1.1)' },
+      { k: 'LAYOUT', v: '3-Column Editorial + Pull-Quote Box' },
+      { k: 'COLOR ACCENT', v: 'Warm Gold (#E8C574) on Linen' }
+    ],
+    fontId: 'solaris-serif',
+    sample: 'SOLARIS EXHIBITION'
+  },
+  {
+    img: 'images/cases/case-3.jpg',
+    meta: 'SEC 04 // HARDWARE SYSTEMS',
+    title: 'Krona 1467 CAD Catalogue',
+    desc: '45-degree chamfered display headings paired with vermilion callout frames, exploded mechanical CAD drawings, and cyan spec tables.',
+    specs: [
+      { k: 'HEADLINE TYPEFACE', v: 'Krona Octa (Bold)' },
+      { k: 'SPEC TABLES', v: 'Tektonik Mono (SIL OFL 1.1)' },
+      { k: 'COLOR ACCENT', v: 'Signal Vermilion (#FF4D2E) + Cyan' }
+    ],
+    fontId: 'krona-octa',
+    sample: 'KRONA 1467 // REV 04'
+  },
+  {
+    img: 'images/cases/case-4.jpg',
+    meta: 'FOLIO 84–85 // SCI-FI WORLD-BUILDING',
+    title: 'Arrakis & Orbital Monograph',
+    desc: 'Dune-inspired desert-monolith calligraphy and orbital ring ciphers framed with Nebula Oblique title blocks.',
+    specs: [
+      { k: 'ALIEN SCRIPTS', v: 'Sietch Script + Guild Cipher' },
+      { k: 'DISPLAY TITLES', v: 'Nebula Oblique (11.5° Shear)' },
+      { k: 'COLOR ACCENT', v: 'Spice Gold + Luminous Violet (#C084FC)' }
+    ],
+    fontId: 'sietch-script',
+    sample: 'SIETCH ARRAKIS'
+  }
+];
+
+const caseReaderModal = document.getElementById('caseReaderModal');
+const crStage = document.getElementById('crStage');
+let currentCaseIdx = 0;
+let currentReaderTarget = null;
+
+function openFullImageViewer(data) {
+  currentReaderTarget = data;
+  document.getElementById('crMeta').textContent = data.meta;
+  document.getElementById('crTitle').textContent = data.title;
+  document.getElementById('crImg').src = data.img;
+  document.getElementById('crDesc').textContent = data.desc;
+  document.getElementById('crSpecs').innerHTML = (data.specs || []).map(s => `
+    <div class="spec-row"><small>${s.k}</small><strong>${s.v}</strong></div>
+  `).join('');
+  crStage.classList.remove('zoomed');
+  document.getElementById('crZoomBtn').innerHTML = 'Zoom 1.5&times;';
+  caseReaderModal.classList.remove('hidden');
+}
+
+function openCaseByIndex(idx) {
+  currentCaseIdx = (idx + CASE_STUDIES.length) % CASE_STUDIES.length;
+  openFullImageViewer(CASE_STUDIES[currentCaseIdx]);
+}
+
+document.querySelectorAll('.case-frame, .case-open-btn').forEach(el => {
+  el.addEventListener('click', () => {
+    const card = el.closest('.case-card');
+    openCaseByIndex(Number(card ? card.dataset.case : el.dataset.case));
+  });
+});
+
+document.getElementById('crPrev').addEventListener('click', () => openCaseByIndex(currentCaseIdx - 1));
+document.getElementById('crNext').addEventListener('click', () => openCaseByIndex(currentCaseIdx + 1));
+document.getElementById('crZoomBtn').addEventListener('click', (e) => {
+  const z = crStage.classList.toggle('zoomed');
+  e.target.innerHTML = z ? 'Reset Zoom 1&times;' : 'Zoom 1.5&times;';
+});
+document.getElementById('closeCaseReader').addEventListener('click', () => caseReaderModal.classList.add('hidden'));
+document.getElementById('caseReaderBackdrop').addEventListener('click', () => caseReaderModal.classList.add('hidden'));
+document.getElementById('crTryBtn').addEventListener('click', () => {
+  if (currentReaderTarget && FONTS.some(f => f.id === currentReaderTarget.fontId)) {
+    pgFont.value = currentReaderTarget.fontId;
+    updatePgWeights();
+    pgInput.textContent = currentReaderTarget.sample || currentReaderTarget.title.toUpperCase();
+    applyPgStyles();
+  }
+  caseReaderModal.classList.add('hidden');
+  document.getElementById('playground').scrollIntoView({ behavior: 'smooth' });
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    [caseReaderModal, bookletModal, glyphModal, cartDrawer].forEach(el => el.classList.add('hidden'));
+  } else if (!caseReaderModal.classList.contains('hidden')) {
+    if (e.key === 'ArrowRight') openCaseByIndex(currentCaseIdx + 1);
+    if (e.key === 'ArrowLeft') openCaseByIndex(currentCaseIdx - 1);
+  }
+});
 
 // Boot
 Promise.all([

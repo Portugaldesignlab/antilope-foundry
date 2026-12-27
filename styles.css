@@ -150,6 +150,54 @@ main { max-width: 1380px; margin: 0 auto; padding: 28px 28px 96px; }
 .id-meta strong { font-size: 13.5px; font-weight: 500; }
 .id-meta small { font-size: 11px; color: var(--muted); }
 
+/* Global UX Signifiers, Focus States & Affordances */
+button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible, [contenteditable="true"]:focus {
+  outline: 2px solid var(--c-sans);
+  outline-offset: 2px;
+}
+.zoomable-frame, .card-cover, .lux-tile, .id-card { cursor: zoom-in; }
+.hover-affordance {
+  position: absolute; top: 12px; right: 12px;
+  background: rgba(9, 9, 11, 0.88); color: var(--text);
+  border: 1px solid rgba(255,255,255,0.22); border-radius: 999px;
+  padding: 5px 11px; font-family: 'Tektonik Mono', monospace; font-size: 10px;
+  letter-spacing: 0.06em; opacity: 0; transform: translateY(-4px);
+  transition: opacity 0.2s ease, transform 0.2s ease; pointer-events: none;
+}
+.zoomable-frame:hover .hover-affordance,
+.card-cover:hover .hover-affordance,
+.lux-tile:hover .hover-affordance,
+.id-card:hover .hover-affordance { opacity: 1; transform: translateY(0); }
+
+.card-tester, .playground-stage { position: relative; }
+.card-tester::after, .playground-stage::after {
+  content: 'TYPE LIVE';
+  position: absolute; top: 8px; right: 10px;
+  font-family: 'Tektonik Mono', monospace; font-size: 9px; letter-spacing: 0.12em;
+  color: var(--muted); opacity: 0.55; pointer-events: none;
+}
+.case-actions-row { display: flex; gap: 8px; }
+.case-actions-row .btn-ghost { flex: 1; }
+
+/* Full-Page Lightbox & Editorial Reader */
+.reader-modal-card { max-width: 1280px; width: 95vw; height: 90vh; margin: 5vh auto; }
+.reader-body { flex: 1; overflow: hidden; display: grid; grid-template-columns: 1fr 300px; gap: 20px; }
+.reader-stage {
+  background: #070709; border: 1px solid var(--border); border-radius: 12px;
+  overflow: auto; display: flex; align-items: center; justify-content: center; padding: 16px;
+}
+.reader-stage img { max-width: 100%; max-height: 100%; object-fit: contain; transition: transform 0.25s ease; border-radius: 6px; }
+.reader-stage.zoomed img { transform: scale(1.5); transform-origin: center center; cursor: zoom-out; }
+.reader-sidebar { display: flex; flex-direction: column; gap: 14px; overflow-y: auto; }
+.reader-desc { margin: 0; font-size: 13px; color: #c4c4d0; line-height: 1.55; }
+.reader-specs { display: flex; flex-direction: column; gap: 8px; }
+.spec-row { background: #0b0b0e; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font-size: 12px; }
+.spec-row small { display: block; font-family: 'Tektonik Mono', monospace; font-size: 9.5px; color: var(--muted); margin-bottom: 3px; }
+
+@media (max-width: 860px) {
+  .reader-body { grid-template-columns: 1fr; }
+}
+
 /* Luxury Brands & Bespoke Furniture Bento Mosaic */
 .luxury-section { margin-top: 64px; padding-top: 44px; border-top: 1px solid var(--border); }
 .luxury-bento {

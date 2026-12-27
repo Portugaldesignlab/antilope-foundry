@@ -186,55 +186,71 @@
       </div>
 
       <div class="cases-grid">
-        <article class="case-card" data-cat="sans">
-          <div class="case-frame">
+        <article class="case-card" data-cat="sans" data-case="0">
+          <div class="case-frame zoomable-frame">
             <img src="images/cases/case-1.jpg" alt="Antilope Issue 09 Architectural Magazine Cover" loading="lazy" />
             <span class="case-callout">COVER // ANTILOPE STUDIO</span>
+            <span class="hover-affordance">&#x2922; View Full Spread</span>
           </div>
           <div class="case-body">
             <div class="case-meta">ISSUE 09 &bull; ARCHITECTURAL MONOGRAPH</div>
             <h3>Antilope Brutalist Cover</h3>
             <p>Wide geometric sans-serif masthead with crossbar-less A paired with Swiss 700 UPM registration callouts and volt spine.</p>
-            <button type="button" class="btn-ghost case-try-btn" data-font="antilope-studio" data-text="ANTILOPE ISSUE 09">Test Antilope Studio &rarr;</button>
+            <div class="case-actions-row">
+              <button type="button" class="btn-ghost case-open-btn" data-case="0">Full Spread &rarr;</button>
+              <button type="button" class="btn-ghost case-try-btn" data-font="antilope-studio" data-text="ANTILOPE ISSUE 09">Type Lab</button>
+            </div>
           </div>
         </article>
 
-        <article class="case-card" data-cat="serif">
-          <div class="case-frame">
+        <article class="case-card" data-cat="serif" data-case="1">
+          <div class="case-frame zoomable-frame">
             <img src="images/cases/case-2.jpg" alt="Solaris Luxury Art Magazine Spread" loading="lazy" />
             <span class="case-callout">SPREAD // SOLARIS SERIF</span>
+            <span class="hover-affordance">&#x2922; View Full Spread</span>
           </div>
           <div class="case-body">
             <div class="case-meta">FOLIO 42 &bull; CULTURAL EDITORIAL</div>
             <h3>Solaris Exhibition Spread</h3>
             <p>High-contrast architectural serif headline across a 3-column Swiss grid with framed pull-quote callouts on travertine.</p>
-            <button type="button" class="btn-ghost case-try-btn" data-font="solaris-serif" data-text="SOLARIS EXHIBITION">Test Solaris Serif &rarr;</button>
+            <div class="case-actions-row">
+              <button type="button" class="btn-ghost case-open-btn" data-case="1">Full Spread &rarr;</button>
+              <button type="button" class="btn-ghost case-try-btn" data-font="solaris-serif" data-text="SOLARIS EXHIBITION">Type Lab</button>
+            </div>
           </div>
         </article>
 
-        <article class="case-card" data-cat="industrial">
-          <div class="case-frame">
+        <article class="case-card" data-cat="industrial" data-case="2">
+          <div class="case-frame zoomable-frame">
             <img src="images/cases/case-3.jpg" alt="Krona 1467 Hardware Systems Catalogue" loading="lazy" />
             <span class="case-callout">CATALOGUE // KRONA OCTA</span>
+            <span class="hover-affordance">&#x2922; View Full Spread</span>
           </div>
           <div class="case-body">
             <div class="case-meta">SEC 04 &bull; HARDWARE SYSTEMS</div>
             <h3>Krona 1467 CAD Catalogue</h3>
             <p>45-degree chamfered display headings paired with vermilion callout frames and cyan Tektonik Mono spec tables.</p>
-            <button type="button" class="btn-ghost case-try-btn" data-font="krona-octa" data-text="KRONA 1467 // REV 04">Test Krona Octa &rarr;</button>
+            <div class="case-actions-row">
+              <button type="button" class="btn-ghost case-open-btn" data-case="2">Full Spread &rarr;</button>
+              <button type="button" class="btn-ghost case-try-btn" data-font="krona-octa" data-text="KRONA 1467 // REV 04">Type Lab</button>
+            </div>
           </div>
         </article>
 
-        <article class="case-card" data-cat="alien">
-          <div class="case-frame">
+        <article class="case-card" data-cat="alien" data-case="3">
+          <div class="case-frame zoomable-frame">
             <img src="images/cases/case-4.jpg" alt="Arrakis Sietch & Guild Sci-Fi Monograph" loading="lazy" />
             <span class="case-callout">MONOGRAPH // SIETCH &amp; GUILD</span>
+            <span class="hover-affordance">&#x2922; View Full Spread</span>
           </div>
           <div class="case-body">
             <div class="case-meta">FOLIO 84–85 &bull; SCI-FI WORLD-BUILDING</div>
             <h3>Arrakis &amp; Orbital Monograph</h3>
             <p>Dune-inspired desert-monolith calligraphy and orbital ring ciphers framed with Nebula Oblique title blocks.</p>
-            <button type="button" class="btn-ghost case-try-btn" data-font="sietch-script" data-text="SIETCH ARRAKIS">Test Sietch Script &rarr;</button>
+            <div class="case-actions-row">
+              <button type="button" class="btn-ghost case-open-btn" data-case="3">Full Spread &rarr;</button>
+              <button type="button" class="btn-ghost case-try-btn" data-font="sietch-script" data-text="SIETCH ARRAKIS">Type Lab</button>
+            </div>
           </div>
         </article>
       </div>
@@ -409,6 +425,35 @@
       </div>
     </section>
   </main>
+
+  <!-- Full-Page Magazine & Specimen Lightbox Reader -->
+  <div id="caseReaderModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="caseReaderBackdrop"></div>
+    <div class="modal-card reader-modal-card">
+      <div class="modal-header">
+        <div>
+          <span id="crMeta" class="eyebrow">EDITORIAL CASE STUDY</span>
+          <h3 id="crTitle">Full-Page Spread</h3>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button id="crPrev" type="button" class="icon-btn" title="Previous">&larr;</button>
+          <button id="crNext" type="button" class="icon-btn" title="Next">&rarr;</button>
+          <button id="crZoomBtn" type="button" class="btn-ghost">Zoom 1.5&times;</button>
+          <button id="closeCaseReader" class="icon-btn" type="button" title="Close (Esc)">&times;</button>
+        </div>
+      </div>
+      <div class="reader-body">
+        <div class="reader-stage" id="crStage">
+          <img id="crImg" src="" alt="Full page view" />
+        </div>
+        <aside class="reader-sidebar">
+          <p id="crDesc" class="reader-desc"></p>
+          <div class="reader-specs" id="crSpecs"></div>
+          <button id="crTryBtn" type="button" class="btn-primary full">Test Typeface in Type Lab &rarr;</button>
+        </aside>
+      </div>
+    </div>
+  </div>
 
   <!-- Full Brand Identity Booklet Modal (Bleu / Pepsi / Mastercard System Style) -->
   <div id="bookletModal" class="modal hidden" role="dialog" aria-modal="true">
