@@ -365,13 +365,63 @@ document.querySelectorAll('.pair-btn, .case-try-btn').forEach(btn => {
   });
 });
 
-// Boot
-fetch('catalog.json')
-  .then(r => r.json())
-  .then(data => {
-    FONTS = data;
-    injectFontFaces(FONTS);
-    initPlayground();
-    renderCatalog();
-    renderCart();
+// 30 Brand Identity Hero Lookbook
+let IDENTITIES = [];
+let activeSector = 'all';
+
+function renderIdentities() {
+  const grid = document.getElementById('identityGrid');
+  if (!grid) return;
+  grid.innerHTML = '';
+  const items = IDENTITIES.filter(i => activeSector === 'all' || i.sector === activeSector);
+  items.forEach(item => {
+    const card = document.createElement('div');
+    card.className = 'id-card';
+    card.style.setProperty('--id-acc', item.accent);
+    card.innerHTML = `
+      <img src="${item.img}" alt="${item.brand} — ${item.medium}" loading="lazy" />
+      <div class="id-meta">
+        <span class="id-sector">${item.sectorLabel} &bull; ${item.fontName}</span>
+        <strong>${item.brand}</strong>
+        <small>${item.medium}</small>
+      </div>
+    `;
+    card.addEventListener('click', () => {
+      document.getElementById('heroSlideImg').src = item.img;
+      document.getElementById('heroEyebrow').textContent = `${item.sectorLabel.toUpperCase()} // ${item.fontName.toUpperCase()}`;
+      document.getElementById('heroHeadline').textContent = item.brand.toUpperCase();
+      document.getElementById('heroSub').textContent = `Applied on ${item.medium} using ${item.fontName} (Mac OTF + Windows PC TTF + Web WOFF2).`;
+      if (FONTS.some(f => f.id === item.fontId)) {
+        pgFont.value = item.fontId;
+        updatePgWeights();
+        pgInput.textContent = item.brand.toUpperCase();
+        applyPgStyles();
+      }
+      document.getElementById('hero-ads').scrollIntoView({ behavior: 'smooth' });
+    });
+    grid.appendChild(card);
   });
+}
+
+document.getElementById('sectorBar').addEventListener('click', (e) => {
+  const btn = e.target.closest('.sec-btn');
+  if (!btn) return;
+  document.querySelectorAll('.sec-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  activeSector = btn.dataset.sec;
+  renderIdentities();
+});
+
+// Boot
+Promise.all([
+  fetch('catalog.json').then(r => r.json()),
+  fetch('identities.json').then(r => r.json())
+]).then(([fontsData, idData]) => {
+  FONTS = fontsData;
+  IDENTITIES = idData;
+  injectFontFaces(FONTS);
+  initPlayground();
+  renderIdentities();
+  renderCatalog();
+  renderCart();
+});

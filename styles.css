@@ -117,6 +117,26 @@ main { max-width: 1380px; margin: 0 auto; padding: 28px 28px 96px; }
 .kpi strong { font-size: 20px; color: var(--c-sans); }
 .kpi span { font-size: 12px; color: var(--muted); }
 
+/* 30-Brand-Identity Hero Lookbook */
+.hero-lookbook { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--border); }
+.lookbook-head { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 14px; margin-bottom: 16px; }
+.lookbook-head h3 { margin: 0; font-size: 20px; font-weight: 500; }
+.sector-bar { display: flex; gap: 6px; flex-wrap: wrap; }
+.sec-btn { background: var(--surface); color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; font-size: 11px; cursor: pointer; }
+.sec-btn.active { background: var(--c-sans); color: #09090b; border-color: var(--c-sans); font-weight: 700; }
+.identity-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.id-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; cursor: pointer; transition: transform 0.2s, border-color 0.2s;
+  display: flex; flex-direction: column;
+}
+.id-card:hover { transform: translateY(-2px); border-color: var(--id-acc, var(--c-sans)); }
+.id-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.id-meta { padding: 10px 12px; display: flex; flex-direction: column; gap: 3px; }
+.id-sector { font-family: 'Tektonik Mono', monospace; font-size: 9.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--id-acc, var(--c-sans)); }
+.id-meta strong { font-size: 13.5px; font-weight: 500; }
+.id-meta small { font-size: 11px; color: var(--muted); }
+
 /* Editorial Magazine Catalogue & Case Studies */
 .cases-section { margin-top: 64px; }
 .case-note { font-family: 'Tektonik Mono', monospace; font-size: 11px; color: var(--muted); }
