@@ -1,0 +1,1287 @@
+[
+  {
+    "id": "antilope-studio",
+    "name": "Antilope Studio",
+    "slug": "Antilope-Studio",
+    "category": "sans",
+    "price": 49,
+    "license": "Commercial Studio",
+    "sample": "ANTILOPE STUDIO",
+    "desc": "Extended architectural geometric sans with crossbar-less A and 9 weights.",
+    "cover": "images/specimens/antilope-studio.png",
+    "weights": [
+      {
+        "label": "ExtraThin",
+        "w": 100,
+        "woff2": "fonts/AntilopeStudio-ExtraThin.woff2"
+      },
+      {
+        "label": "Thin",
+        "w": 200,
+        "woff2": "fonts/AntilopeStudio-Thin.woff2"
+      },
+      {
+        "label": "Light",
+        "w": 300,
+        "woff2": "fonts/AntilopeStudio-Light.woff2"
+      },
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/AntilopeStudio-Regular.woff2"
+      },
+      {
+        "label": "Medium",
+        "w": 500,
+        "woff2": "fonts/AntilopeStudio-Medium.woff2"
+      },
+      {
+        "label": "SemiBold",
+        "w": 600,
+        "woff2": "fonts/AntilopeStudio-SemiBold.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/AntilopeStudio-Bold.woff2"
+      },
+      {
+        "label": "ExtraBold",
+        "w": 800,
+        "woff2": "fonts/AntilopeStudio-ExtraBold.woff2"
+      },
+      {
+        "label": "Black",
+        "w": 900,
+        "woff2": "fonts/AntilopeStudio-Black.woff2"
+      }
+    ],
+    "defaultWeight": 500,
+    "downloadZip": null
+  },
+  {
+    "id": "bauhaus-grid",
+    "name": "Bauhaus Grid",
+    "slug": "Bauhaus-Grid",
+    "category": "sans",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "BAUHAUS GRID 26",
+    "desc": "Pure geometric proportions with subtle 16-unit architectural corner relief.",
+    "cover": "images/specimens/bauhaus-grid.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/BauhausGrid-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/BauhausGrid-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Bauhaus-Grid-Free.zip"
+  },
+  {
+    "id": "vektor-extended",
+    "name": "Vektor Extended",
+    "slug": "Vektor-Extended",
+    "category": "sans",
+    "price": 45,
+    "license": "Commercial Studio",
+    "sample": "VEKTOR WIDE",
+    "desc": "Ultra-wide extended grotesque engineered for cinema titles and branding.",
+    "cover": "images/specimens/vektor-extended.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/VektorExtended-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/VektorExtended-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "kinetix-sans",
+    "name": "Kinetix Sans",
+    "slug": "Kinetix-Sans",
+    "category": "sans",
+    "price": 39,
+    "license": "Commercial Studio",
+    "sample": "KINETIX MOTION",
+    "desc": "Forward-leaning dynamic geometric sans for motorsport and kinetic UI.",
+    "cover": "images/specimens/kinetix-sans.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/KinetixSans-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/KinetixSans-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "monolith-grotesque",
+    "name": "Monolith Grotesque",
+    "slug": "Monolith-Grotesque",
+    "category": "sans",
+    "price": 55,
+    "license": "Commercial Studio",
+    "sample": "MONOLITH 01",
+    "desc": "Heavy architectural grotesque with tight internal apertures.",
+    "cover": "images/specimens/monolith-grotesque.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/MonolithGrotesque-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/MonolithGrotesque-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "helios-wide",
+    "name": "Helios Wide",
+    "slug": "Helios-Wide",
+    "category": "sans",
+    "price": 0,
+    "license": "CC BY 4.0",
+    "sample": "HELIOS SOLAR",
+    "desc": "Light-weight wide solar grotesque with generous horizontal rhythm.",
+    "cover": "images/specimens/helios-wide.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/HeliosWide-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/HeliosWide-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Helios-Wide-Free.zip"
+  },
+  {
+    "id": "forma-neo",
+    "name": "Forma Neo",
+    "slug": "Forma-Neo",
+    "category": "sans",
+    "price": 35,
+    "license": "Commercial Studio",
+    "sample": "FORMA SYSTEM",
+    "desc": "Balanced Swiss neo-grotesque with softened geometric terminals.",
+    "cover": "images/specimens/forma-neo.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/FormaNeo-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/FormaNeo-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "axiom-condensed",
+    "name": "Axiom Condensed",
+    "slug": "Axiom-Condensed",
+    "category": "sans",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "AXIOM COMPACT",
+    "desc": "Space-efficient vertical geometric sans for dense editorial headlines.",
+    "cover": "images/specimens/axiom-condensed.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/AxiomCondensed-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/AxiomCondensed-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Axiom-Condensed-Free.zip"
+  },
+  {
+    "id": "strata-geometric",
+    "name": "Strata Geometric",
+    "slug": "Strata-Geometric",
+    "category": "sans",
+    "price": 42,
+    "license": "Commercial Studio",
+    "sample": "STRATA LAYER",
+    "desc": "Bold layered geometric display with crisp horizontal balance.",
+    "cover": "images/specimens/strata-geometric.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/StrataGeometric-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/StrataGeometric-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "pillar-grotesk",
+    "name": "Pillar Grotesk",
+    "slug": "Pillar-Grotesk",
+    "category": "sans",
+    "price": 29,
+    "license": "Commercial Studio",
+    "sample": "PILLAR ARCH",
+    "desc": "Sharp 90-degree architectural grotesque for wayfinding & print.",
+    "cover": "images/specimens/pillar-grotesk.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/PillarGrotesk-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/PillarGrotesk-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "tektonik-mono",
+    "name": "Tektonik Mono",
+    "slug": "Tektonik-Mono",
+    "category": "mono",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "ARCHITEKT / 2026",
+    "desc": "Monospaced technical sans with rounded capsule stroke terminals.",
+    "cover": "images/specimens/tektonik-mono.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/TektonikMono-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/TektonikMono-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Tektonik-Mono-Free.zip"
+  },
+  {
+    "id": "terminal-zero",
+    "name": "Terminal Zero",
+    "slug": "Terminal-Zero",
+    "category": "mono",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "SYS://TERM_00",
+    "desc": "Crisp lightweight coding & HUD monospace with open capsule geometry.",
+    "cover": "images/specimens/terminal-zero.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/TerminalZero-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/TerminalZero-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Terminal-Zero-Free.zip"
+  },
+  {
+    "id": "cad-plotter",
+    "name": "CAD Plotter",
+    "slug": "CAD-Plotter",
+    "category": "mono",
+    "price": 34,
+    "license": "Commercial Studio",
+    "sample": "PLOT.DXF 1:100",
+    "desc": "Ultra-precise hairline CNC/CAD plotter monospace for technical drawings.",
+    "cover": "images/specimens/cad-plotter.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/CADPlotter-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/CADPlotter-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "telemetry-sans",
+    "name": "Telemetry Sans",
+    "slug": "Telemetry-Sans",
+    "category": "mono",
+    "price": 39,
+    "license": "Commercial Studio",
+    "sample": "ORBIT 402.8 KM",
+    "desc": "Slanted aerospace telemetry monospace for mission dashboards.",
+    "cover": "images/specimens/telemetry-sans.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/TelemetrySans-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/TelemetrySans-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "circuit-mono",
+    "name": "Circuit Mono",
+    "slug": "Circuit-Mono",
+    "category": "mono",
+    "price": 0,
+    "license": "CC BY 4.0",
+    "sample": "PCB // REV 4.2",
+    "desc": "Bold PCB silkscreen monospace with high-visibility rounded strokes.",
+    "cover": "images/specimens/circuit-mono.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/CircuitMono-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/CircuitMono-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Circuit-Mono-Free.zip"
+  },
+  {
+    "id": "gridline-code",
+    "name": "Gridline Code",
+    "slug": "Gridline-Code",
+    "category": "mono",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "GRID[0x7F]",
+    "desc": "Compact developer monospace tuned for high-density terminals.",
+    "cover": "images/specimens/gridline-code.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/GridlineCode-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/GridlineCode-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Gridline-Code-Free.zip"
+  },
+  {
+    "id": "vector-trace",
+    "name": "Vector Trace",
+    "slug": "Vector-Trace",
+    "category": "mono",
+    "price": 32,
+    "license": "Commercial Studio",
+    "sample": "TRACE // 09",
+    "desc": "Oblique vector-plotter monospace with clean diagonal tension.",
+    "cover": "images/specimens/vector-trace.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/VectorTrace-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/VectorTrace-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "draftsman-mono",
+    "name": "Draftsman Mono",
+    "slug": "Draftsman-Mono",
+    "category": "mono",
+    "price": 44,
+    "license": "Commercial Studio",
+    "sample": "ELEVATION +12M",
+    "desc": "Wide architectural blueprint monospace for title blocks.",
+    "cover": "images/specimens/draftsman-mono.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/DraftsmanMono-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/DraftsmanMono-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "iso-metric",
+    "name": "ISO Metric",
+    "slug": "ISO-Metric",
+    "category": "mono",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "ISO-3098-B",
+    "desc": "Standardized technical lettering inspired by ISO engineering stencils.",
+    "cover": "images/specimens/iso-metric.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/ISOMetric-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/ISOMetric-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/ISO-Metric-Free.zip"
+  },
+  {
+    "id": "protocol-mono",
+    "name": "Protocol Mono",
+    "slug": "Protocol-Mono",
+    "category": "mono",
+    "price": 48,
+    "license": "Commercial Studio",
+    "sample": "HTTP/3 SECURE",
+    "desc": "Heavy industrial terminal monospace for bold UI badges.",
+    "cover": "images/specimens/protocol-mono.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/ProtocolMono-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/ProtocolMono-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "krona-octa",
+    "name": "Krona Octa",
+    "slug": "Krona-Octa",
+    "category": "industrial",
+    "price": 39,
+    "license": "Commercial Studio",
+    "sample": "BELLA SKY 1467",
+    "desc": "45-degree chamfered octagonal display built for signage and HUDs.",
+    "cover": "images/specimens/krona-octa.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/KronaOcta-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/KronaOcta-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "aether-stencil",
+    "name": "Aether Stencil",
+    "slug": "Aether-Stencil",
+    "category": "industrial",
+    "price": 0,
+    "license": "CC BY 4.0",
+    "sample": "MARS PLANET RED",
+    "desc": "Futuristic space-age stencil display with floating geometric bars.",
+    "cover": "images/specimens/aether-stencil.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/AetherStencil-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/AetherStencil-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Aether-Stencil-Free.zip"
+  },
+  {
+    "id": "modura-grotesk",
+    "name": "Modura Grotesk",
+    "slug": "Modura-Grotesk",
+    "category": "industrial",
+    "price": 59,
+    "license": "Commercial Studio",
+    "sample": "MODURA UTILITY",
+    "desc": "Heavy industrial utility grotesque for posters and packaging.",
+    "cover": "images/specimens/modura-grotesk.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/ModuraGrotesk-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/ModuraGrotesk-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "bunker-stencil",
+    "name": "Bunker Stencil",
+    "slug": "Bunker-Stencil",
+    "category": "industrial",
+    "price": 42,
+    "license": "Commercial Studio",
+    "sample": "SECTOR 07-B",
+    "desc": "Heavy military-grade stencil display with wide structural bridges.",
+    "cover": "images/specimens/bunker-stencil.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/BunkerStencil-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/BunkerStencil-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "tarmac-heavy",
+    "name": "Tarmac Heavy",
+    "slug": "Tarmac-Heavy",
+    "category": "industrial",
+    "price": 49,
+    "license": "Commercial Studio",
+    "sample": "RUNWAY 24L",
+    "desc": "Ultra-bold airport tarmac & freight signage chamfer display.",
+    "cover": "images/specimens/tarmac-heavy.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/TarmacHeavy-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/TarmacHeavy-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "octagon-45",
+    "name": "Octagon 45",
+    "slug": "Octagon-45",
+    "category": "industrial",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "CHAMFER 45 DEG",
+    "desc": "Deep 45-degree bevelled octagonal display under open source.",
+    "cover": "images/specimens/octagon-45.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/Octagon45-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/Octagon45-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Octagon-45-Free.zip"
+  },
+  {
+    "id": "cargo-cut",
+    "name": "Cargo Cut",
+    "slug": "Cargo-Cut",
+    "category": "industrial",
+    "price": 0,
+    "license": "CC BY 4.0",
+    "sample": "FREIGHT // 88",
+    "desc": "Forward-slanting industrial cargo stencil with kinetic cuts.",
+    "cover": "images/specimens/cargo-cut.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/CargoCut-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/CargoCut-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Cargo-Cut-Free.zip"
+  },
+  {
+    "id": "gantry-display",
+    "name": "Gantry Display",
+    "slug": "Gantry-Display",
+    "category": "industrial",
+    "price": 45,
+    "license": "Commercial Studio",
+    "sample": "CRANE BAY 04",
+    "desc": "Condensed heavy octagonal display for vertical poster stacks.",
+    "cover": "images/specimens/gantry-display.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/GantryDisplay-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/GantryDisplay-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "brutal-block",
+    "name": "Brutal Block",
+    "slug": "Brutal-Block",
+    "category": "industrial",
+    "price": 54,
+    "license": "Commercial Studio",
+    "sample": "BRUTALISM 26",
+    "desc": "Massive neo-brutalist block display with minimal corner relief.",
+    "cover": "images/specimens/brutal-block.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/BrutalBlock-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/BrutalBlock-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "forge-industrial",
+    "name": "Forge Industrial",
+    "slug": "Forge-Industrial",
+    "category": "industrial",
+    "price": 36,
+    "license": "Commercial Studio",
+    "sample": "FORGE STEEL",
+    "desc": "Wide architectural stencil with crisp, minimal structural gaps.",
+    "cover": "images/specimens/forge-industrial.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/ForgeIndustrial-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/ForgeIndustrial-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "solaris-serif",
+    "name": "Solaris Serif",
+    "slug": "Solaris-Serif",
+    "category": "serif",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "SOLARIS SERIF",
+    "desc": "High-contrast architectural slab/razor serif for editorial headlines.",
+    "cover": "images/specimens/solaris-serif.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/SolarisSerif-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/SolarisSerif-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Solaris-Serif-Free.zip"
+  },
+  {
+    "id": "vespera-slab",
+    "name": "Vespera Slab",
+    "slug": "Vespera-Slab",
+    "category": "serif",
+    "price": 49,
+    "license": "Commercial Studio",
+    "sample": "VESPERA PRESS",
+    "desc": "Bold architectural slab serif with razor-thin horizontal hairlines.",
+    "cover": "images/specimens/vespera-slab.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/VesperaSlab-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/VesperaSlab-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "didot-razor",
+    "name": "Didot Razor",
+    "slug": "Didot-Razor",
+    "category": "serif",
+    "price": 55,
+    "license": "Commercial Studio",
+    "sample": "VOGUE ATELIER",
+    "desc": "High-fashion contrast serif with crisp geometric verticality.",
+    "cover": "images/specimens/didot-razor.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/DidotRazor-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/DidotRazor-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "aurelia-editorial",
+    "name": "Aurelia Editorial",
+    "slug": "Aurelia-Editorial",
+    "category": "serif",
+    "price": 0,
+    "license": "CC BY 4.0",
+    "sample": "AURELIA ART",
+    "desc": "Balanced editorial display serif free under Creative Commons.",
+    "cover": "images/specimens/aurelia-editorial.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/AureliaEditorial-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/AureliaEditorial-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Aurelia-Editorial-Free.zip"
+  },
+  {
+    "id": "codex-serif",
+    "name": "Codex Serif",
+    "slug": "Codex-Serif",
+    "category": "serif",
+    "price": 39,
+    "license": "Commercial Studio",
+    "sample": "CODEX ARCHIVE",
+    "desc": "Condensed book-title serif engineered for Swiss exhibition catalogs.",
+    "cover": "images/specimens/codex-serif.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/CodexSerif-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/CodexSerif-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "monument-slab",
+    "name": "Monument Slab",
+    "slug": "Monument-Slab",
+    "category": "serif",
+    "price": 59,
+    "license": "Commercial Studio",
+    "sample": "MONUMENTAL",
+    "desc": "Wide monumental slab serif for cultural institutions and museums.",
+    "cover": "images/specimens/monument-slab.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/MonumentSlab-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/MonumentSlab-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "verona-contrast",
+    "name": "Verona Contrast",
+    "slug": "Verona-Contrast",
+    "category": "serif",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "VERONA 1964",
+    "desc": "Light-weight architectural serif with refined geometric bowls.",
+    "cover": "images/specimens/verona-contrast.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/VeronaContrast-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/VeronaContrast-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Verona-Contrast-Free.zip"
+  },
+  {
+    "id": "chronicle-display",
+    "name": "Chronicle Display",
+    "slug": "Chronicle-Display",
+    "category": "serif",
+    "price": 44,
+    "license": "Commercial Studio",
+    "sample": "CHRONICLE NO.9",
+    "desc": "Oblique high-contrast editorial serif for magazine mastheads.",
+    "cover": "images/specimens/chronicle-display.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/ChronicleDisplay-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/ChronicleDisplay-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "quarto-serif",
+    "name": "Quarto Serif",
+    "slug": "Quarto-Serif",
+    "category": "serif",
+    "price": 35,
+    "license": "Commercial Studio",
+    "sample": "QUARTO EDITION",
+    "desc": "Wide geometric serif with generous tracking and clean serifs.",
+    "cover": "images/specimens/quarto-serif.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/QuartoSerif-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/QuartoSerif-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "obelisk-slab",
+    "name": "Obelisk Slab",
+    "slug": "Obelisk-Slab",
+    "category": "serif",
+    "price": 49,
+    "license": "Commercial Studio",
+    "sample": "OBELISK STONE",
+    "desc": "Heavy stone-carved slab display with stark black-white contrast.",
+    "cover": "images/specimens/obelisk-slab.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/ObeliskSlab-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/ObeliskSlab-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "sietch-script",
+    "name": "Sietch Script",
+    "slug": "Sietch-Script",
+    "category": "alien",
+    "price": 0,
+    "license": "CC BY 4.0",
+    "sample": "ARRAKIS SIETCH",
+    "desc": "Dune-inspired alien desert-monolith calligraphy with diamond diacritics.",
+    "cover": "images/specimens/sietch-script.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/SietchScript-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/SietchScript-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Sietch-Script-Free.zip"
+  },
+  {
+    "id": "guild-cipher",
+    "name": "Guild Cipher",
+    "slug": "Guild-Cipher",
+    "category": "alien",
+    "price": 45,
+    "license": "Commercial Studio",
+    "sample": "SPACING GUILD",
+    "desc": "Dune-inspired orbital alien cipher with interlocking rings & nodes.",
+    "cover": "images/specimens/guild-cipher.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/GuildCipher-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/GuildCipher-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "nebula-oblique",
+    "name": "Nebula Oblique",
+    "slug": "Nebula-Oblique",
+    "category": "alien",
+    "price": 42,
+    "license": "Commercial Studio",
+    "sample": "NEBULA OBLIQUE",
+    "desc": "Forward-sheared 11.5-deg extended sci-fi display for aerospace HUDs.",
+    "cover": "images/specimens/nebula-oblique.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/NebulaOblique-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/NebulaOblique-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "arrakis-runes",
+    "name": "Arrakis Runes",
+    "slug": "Arrakis-Runes",
+    "category": "alien",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "SPICE MELANGE",
+    "desc": "Slanted desert-carved alien runes under SIL Open Font License.",
+    "cover": "images/specimens/arrakis-runes.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/ArrakisRunes-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/ArrakisRunes-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Arrakis-Runes-Free.zip"
+  },
+  {
+    "id": "xeno-glyph",
+    "name": "Xeno Glyph",
+    "slug": "Xeno-Glyph",
+    "category": "alien",
+    "price": 48,
+    "license": "Commercial Studio",
+    "sample": "XENO PROTOCOL",
+    "desc": "Heavy astronomical alien glyph system for sci-fi worldbuilding.",
+    "cover": "images/specimens/xeno-glyph.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/XenoGlyph-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/XenoGlyph-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "hyperion-sans",
+    "name": "Hyperion Sans",
+    "slug": "Hyperion-Sans",
+    "category": "alien",
+    "price": 39,
+    "license": "Commercial Studio",
+    "sample": "HYPERION GATE",
+    "desc": "Fast oblique sci-fi stencil for starship hull markings.",
+    "cover": "images/specimens/hyperion-sans.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/HyperionSans-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/HyperionSans-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "orbital-script",
+    "name": "Orbital Script",
+    "slug": "Orbital-Script",
+    "category": "alien",
+    "price": 0,
+    "license": "CC BY 4.0",
+    "sample": "ORBITAL RING",
+    "desc": "Fine-line slanted orbital alien cipher free under CC BY 4.0.",
+    "cover": "images/specimens/orbital-script.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/OrbitalScript-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/OrbitalScript-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Orbital-Script-Free.zip"
+  },
+  {
+    "id": "kwisatz-sans",
+    "name": "Kwisatz Sans",
+    "slug": "Kwisatz-Sans",
+    "category": "alien",
+    "price": 52,
+    "license": "Commercial Studio",
+    "sample": "KWISATZ HADERACH",
+    "desc": "Bold monumental Dune-inspired monolith script for film titles.",
+    "cover": "images/specimens/kwisatz-sans.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/KwisatzSans-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/KwisatzSans-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  },
+  {
+    "id": "void-calligra",
+    "name": "Void Calligra",
+    "slug": "Void-Calligra",
+    "category": "alien",
+    "price": 0,
+    "license": "SIL OFL 1.1",
+    "sample": "VOID WHISPER",
+    "desc": "Back-slanted ceremonial alien calligraphy under SIL OFL 1.1.",
+    "cover": "images/specimens/void-calligra.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/VoidCalligra-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/VoidCalligra-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": "downloads/Void-Calligra-Free.zip"
+  },
+  {
+    "id": "solstice-alien",
+    "name": "Solstice Alien",
+    "slug": "Solstice-Alien",
+    "category": "alien",
+    "price": 44,
+    "license": "Commercial Studio",
+    "sample": "SOLSTICE 10191",
+    "desc": "Wide ceremonial Spacing-Guild cipher for luxury sci-fi packaging.",
+    "cover": "images/specimens/solstice-alien.png",
+    "weights": [
+      {
+        "label": "Regular",
+        "w": 400,
+        "woff2": "fonts/SolsticeAlien-Regular.woff2"
+      },
+      {
+        "label": "Bold",
+        "w": 700,
+        "woff2": "fonts/SolsticeAlien-Bold.woff2"
+      }
+    ],
+    "defaultWeight": 400,
+    "downloadZip": null
+  }
+]

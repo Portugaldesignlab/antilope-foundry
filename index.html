@@ -3,18 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ANTILOPE FOUNDRY — Original Typefaces for Mac &amp; PC</title>
+  <title>ANTILOPE FOUNDRY — 50 Original Typefaces for Mac &amp; PC</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="theme-obsidian">
+<body>
   <header class="topbar">
     <div class="brand">
       <span class="brand-mark">ANTILOPE</span>
-      <span class="brand-sub">FOUNDRY</span>
+      <span class="brand-sub">FOUNDRY // 50</span>
     </div>
     <nav class="nav-links">
-      <a href="#playground">Live Tester</a>
-      <a href="#catalog">Typefaces</a>
+      <a href="#hero-ads">Showcase</a>
+      <a href="#playground">Type Lab</a>
+      <a href="#catalog">50 Typefaces</a>
       <a href="#licensing">Licensing</a>
     </nav>
     <button id="cartBtn" class="cart-btn" type="button">
@@ -24,21 +25,55 @@
   </header>
 
   <main>
-    <!-- Hero + Interactive Playground -->
-    <section id="playground" class="hero">
-      <div class="hero-header">
-        <p class="eyebrow">MAC &amp; WINDOWS PC &bull; OTF + TTF + WOFF2</p>
-        <h1 class="hero-title">ARCHITECTURAL, SCI-FI &amp; ALIEN TYPEFACES</h1>
-        <p class="hero-desc">
-          Commercial studio families and free Open Source / Creative Commons typefaces.
-          Test every weight live below before you license or download.
-        </p>
+    <!-- Hero Marketing & Sales Showcase -->
+    <section id="hero-ads" class="hero-ads">
+      <div class="hero-banner-wrap">
+        <img id="heroSlideImg" src="images/hero-1.png" alt="Antilope Foundry Type System" />
+        <div class="hero-overlay">
+          <div class="hero-copy">
+            <span id="heroEyebrow" class="hero-pill">CAMPAIGN 01 // THE COMPLETE 50-FONT SYSTEM</span>
+            <h1 id="heroHeadline">PRECISION TYPE FOR TYPOGRAPHERS</h1>
+            <p id="heroSub">50 original typeface families engineered with optical overshoots, Mac OTF + Windows PC TTF, and instant Web WOFF2 previews.</p>
+            <div class="hero-ctas">
+              <a href="#catalog" class="btn-primary">Explore All 50 Fonts</a>
+              <button id="heroFreeBtn" type="button" class="btn-free-outline">Browse Free Open Source (OFL / CC BY)</button>
+            </div>
+          </div>
+          <div class="hero-tabs" id="heroTabs">
+            <button type="button" class="hero-tab active" data-slide="0">01. System 50</button>
+            <button type="button" class="hero-tab" data-slide="1">02. Serif &amp; Octa</button>
+            <button type="button" class="hero-tab" data-slide="2">03. Alien &amp; Dune</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi"><strong>50</strong><span>Original Families</span></div>
+        <div class="kpi"><strong>5</strong><span>Color-Coded Disciplines</span></div>
+        <div class="kpi"><strong>OTF + TTF</strong><span>Mac &amp; Windows PC</span></div>
+        <div class="kpi"><strong>OFL / CC / PRO</strong><span>Flexible Licensing</span></div>
+      </div>
+    </section>
+
+    <!-- Interactive Type Lab -->
+    <section id="playground" class="playground-section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">INTERACTIVE SPECIMEN LAB</p>
+          <h2>Live Type Tester</h2>
+        </div>
+        <div class="surface-pills" id="surfacePills">
+          <button type="button" data-surface="obsidian" class="active">Obsidian</button>
+          <button type="button" data-surface="paper">Paper</button>
+          <button type="button" data-surface="blueprint">Blueprint</button>
+          <button type="button" data-surface="spice">Arrakis</button>
+        </div>
       </div>
 
       <div class="playground-panel">
         <div class="playground-controls">
           <label class="ctrl">
-            <span>Typeface</span>
+            <span>Typeface (50 Families)</span>
             <select id="pgFont"></select>
           </label>
           <label class="ctrl">
@@ -46,22 +81,13 @@
             <select id="pgWeight"></select>
           </label>
           <label class="ctrl">
-            <span>Size <strong id="pgSizeVal">76px</strong></span>
-            <input id="pgSize" type="range" min="28" max="140" value="76" />
+            <span>Size <strong id="pgSizeVal">72px</strong></span>
+            <input id="pgSize" type="range" min="24" max="140" value="72" />
           </label>
           <label class="ctrl">
-            <span>Tracking <strong id="pgTrackVal">0.04em</strong></span>
-            <input id="pgTrack" type="range" min="-6" max="25" value="4" />
+            <span>Tracking <strong id="pgTrackVal">0.03em</strong></span>
+            <input id="pgTrack" type="range" min="-6" max="25" value="3" />
           </label>
-          <div class="ctrl">
-            <span>Surface</span>
-            <div class="surface-pills" id="surfacePills">
-              <button type="button" data-surface="obsidian" class="active">Obsidian</button>
-              <button type="button" data-surface="paper">Paper</button>
-              <button type="button" data-surface="spice">Arrakis</button>
-              <button type="button" data-surface="acid">Utility</button>
-            </div>
-          </div>
         </div>
         <div id="pgStage" class="playground-stage surface-obsidian">
           <div id="pgInput" class="pg-editable" contenteditable="true" spellcheck="false">ANTILOPE STUDIO 2026</div>
@@ -69,40 +95,52 @@
       </div>
     </section>
 
-    <!-- Catalog -->
+    <!-- Color-Coded 50-Font Catalog -->
     <section id="catalog" class="catalog">
       <div class="catalog-head">
         <div>
-          <p class="eyebrow">CATALOG &bull; 9 ORIGINAL FAMILIES</p>
-          <h2>Typeface Collection</h2>
+          <p class="eyebrow">COLOR-CODED FOUNDRY CATALOG</p>
+          <h2>50 Original Typefaces</h2>
         </div>
-        <div class="filter-bar" id="filterBar">
-          <button type="button" class="filter-btn active" data-filter="all">All (6)</button>
-          <button type="button" class="filter-btn" data-filter="commercial">Commercial</button>
-          <button type="button" class="filter-btn" data-filter="free">Free (OFL &amp; CC BY)</button>
-          <button type="button" class="filter-btn" data-filter="alien">Alien / Sci-Fi</button>
+        <div class="catalog-tools">
+          <input id="searchInput" class="search-input" type="search" placeholder="Search 50 fonts (e.g. Antilope, Mono, Serif, Dune)..." />
+          <div class="license-toggle" id="licenseToggle">
+            <button type="button" class="lic-btn active" data-lic="all">All Licenses</button>
+            <button type="button" class="lic-btn" data-lic="commercial">Commercial</button>
+            <button type="button" class="lic-btn" data-lic="free">Free (OFL / CC BY)</button>
+          </div>
         </div>
       </div>
 
+      <div class="discipline-bar" id="disciplineBar">
+        <button type="button" class="disc-btn active" data-cat="all">All 50</button>
+        <button type="button" class="disc-btn cat-sans" data-cat="sans"><i class="dot"></i>Architectural Sans (10)</button>
+        <button type="button" class="disc-btn cat-mono" data-cat="mono"><i class="dot"></i>Technical Mono (10)</button>
+        <button type="button" class="disc-btn cat-industrial" data-cat="industrial"><i class="dot"></i>Industrial &amp; Stencil (10)</button>
+        <button type="button" class="disc-btn cat-serif" data-cat="serif"><i class="dot"></i>Editorial Serif (10)</button>
+        <button type="button" class="disc-btn cat-alien" data-cat="alien"><i class="dot"></i>Alien &amp; Sci-Fi (10)</button>
+      </div>
+
+      <div id="resultCount" class="result-count">Showing 50 of 50 families</div>
       <div id="fontGrid" class="font-grid"></div>
     </section>
 
     <!-- Licensing Matrix -->
     <section id="licensing" class="licensing">
       <p class="eyebrow">LICENSING &amp; FORMATS</p>
-      <h2>Mac, Windows PC &amp; Web Ready</h2>
+      <h2>Built for Mac, Windows PC &amp; Web</h2>
       <div class="license-grid">
         <div class="lic-card">
           <h3>Commercial Studio</h3>
-          <p>Includes OTF (Mac) &amp; TTF (Windows PC). Licensed for commercial branding, posters, products, and client work. Download delivered upon checkout.</p>
+          <p>Includes Mac `.OTF` &amp; Windows PC `.TTF`. Commercial fonts are strictly gated behind license purchase and delivered upon checkout.</p>
         </div>
         <div class="lic-card">
           <h3>SIL Open Font License 1.1</h3>
-          <p>Free for personal and commercial use, study, and redistribution. Instant `.ZIP` download directly from the catalog.</p>
+          <p>Free open-source typefaces for personal, academic, and commercial projects. Direct `.ZIP` download available on every free card.</p>
         </div>
         <div class="lic-card">
           <h3>Creative Commons CC BY 4.0</h3>
-          <p>Free to share and adapt for personal or commercial work with attribution to Antilope Foundry. Instant `.ZIP` download directly from the catalog.</p>
+          <p>Free to share, remix, and use commercially with attribution to Antilope Foundry. Direct `.ZIP` download available on every CC BY card.</p>
         </div>
       </div>
     </section>
@@ -147,8 +185,8 @@
   </aside>
 
   <footer class="footer">
-    <span>&copy; 2026 Antilope Foundry &mdash; Original Typefaces for Mac &amp; PC</span>
-    <span>Free fonts under SIL OFL 1.1 &amp; CC BY 4.0 &bull; Commercial fonts gated by license purchase</span>
+    <span>&copy; 2026 Antilope Foundry &mdash; 50 Original Typefaces for Mac &amp; PC</span>
+    <span>Free fonts: SIL OFL 1.1 &amp; CC BY 4.0 &bull; Commercial fonts: Licensed checkout only</span>
   </footer>
 
   <script src="app.js"></script>

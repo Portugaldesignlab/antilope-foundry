@@ -1,149 +1,21 @@
-const FONTS = [
+const HERO_SLIDES = [
   {
-    id: 'antilope-studio',
-    name: 'Antilope Studio',
-    category: 'commercial',
-    tags: ['commercial'],
-    license: 'Commercial Studio',
-    price: 49,
-    cover: 'images/antilope-studio.png',
-    sample: 'ANTILOPE STUDIO',
-    desc: 'Extended architectural geometric sans with crossbar-less A and 9 weights (ExtraThin to Black). Mac & PC.',
-    weights: [
-      { label: 'ExtraThin', w: 100 }, { label: 'Thin', w: 200 }, { label: 'Light', w: 300 },
-      { label: 'Regular', w: 400 }, { label: 'Medium', w: 500 }, { label: 'SemiBold', w: 600 },
-      { label: 'Bold', w: 700 }, { label: 'ExtraBold', w: 800 }, { label: 'Black', w: 900 }
-    ],
-    defaultWeight: 500,
-    downloadZip: null
+    img: 'images/hero-1.png',
+    pill: 'CAMPAIGN 01 // THE COMPLETE 50-FONT SYSTEM',
+    title: 'PRECISION TYPE FOR TYPOGRAPHERS',
+    sub: '50 original typeface families engineered with optical overshoots, Mac OTF + Windows PC TTF, and instant Web WOFF2 previews.'
   },
   {
-    id: 'tektonik-mono',
-    name: 'Tektonik Mono',
-    category: 'free',
-    tags: ['free'],
-    license: 'SIL OFL 1.1 (Free)',
-    price: 0,
-    cover: 'images/tektonik-mono.png',
-    sample: 'ARCHITEKT / 2026',
-    desc: 'Open-source monospaced technical sans with rounded capsule terminals. Free for personal & commercial use.',
-    weights: [
-      { label: 'Light', w: 300 }, { label: 'Regular', w: 400 }, { label: 'Bold', w: 700 }
-    ],
-    defaultWeight: 400,
-    downloadZip: 'downloads/Tektonik-Mono-Free-OFL.zip'
+    img: 'images/hero-2.png',
+    pill: 'CAMPAIGN 02 // EDITORIAL SERIF & 45° CHAMFER',
+    title: 'ARCHITECTURAL CONTRAST & SIGNAGE',
+    sub: 'From razor-thin high-contrast editorial serifs to heavy 45-degree chamfered industrial wayfinding systems.'
   },
   {
-    id: 'krona-octa',
-    name: 'Krona Octa',
-    category: 'commercial',
-    tags: ['commercial'],
-    license: 'Commercial Display',
-    price: 39,
-    cover: 'images/krona-octa.png',
-    sample: 'BELLA SKY 1467',
-    desc: '45-degree chamfered octagonal display typeface built for wayfinding, architectural signage, and HUDs.',
-    weights: [
-      { label: 'Light', w: 300 }, { label: 'Regular', w: 400 }, { label: 'Bold', w: 700 }
-    ],
-    defaultWeight: 400,
-    downloadZip: null
-  },
-  {
-    id: 'aether-stencil',
-    name: 'Aether Stencil',
-    category: 'free',
-    tags: ['free', 'alien'],
-    license: 'CC BY 4.0 (Free)',
-    price: 0,
-    cover: 'images/aether-stencil.png',
-    sample: 'MARS PLANET RED',
-    desc: 'Futuristic space-age stencil display with floating geometric bars. Free under Creative Commons Attribution 4.0.',
-    weights: [
-      { label: 'Thin', w: 200 }, { label: 'Regular', w: 400 }, { label: 'Bold', w: 700 }
-    ],
-    defaultWeight: 700,
-    downloadZip: 'downloads/Aether-Stencil-Free-CC-BY.zip'
-  },
-  {
-    id: 'modura-grotesk',
-    name: 'Modura Grotesk',
-    category: 'commercial',
-    tags: ['commercial'],
-    license: 'Commercial Utility',
-    price: 59,
-    cover: 'images/modura-grotesk.png',
-    sample: 'MODURA UTILITY',
-    desc: 'Heavy industrial utility grotesk engineered for high-impact posters, packaging, and brutalist grids.',
-    weights: [
-      { label: 'Regular', w: 400 }, { label: 'Bold', w: 700 }, { label: 'Black', w: 900 }
-    ],
-    defaultWeight: 900,
-    downloadZip: null
-  },
-  {
-    id: 'sietch-script',
-    name: 'Sietch Script',
-    category: 'free',
-    tags: ['free', 'alien'],
-    license: 'CC BY 4.0 (Free)',
-    price: 0,
-    cover: 'images/dune-alien.png',
-    sample: 'ARRAKIS SIETCH',
-    desc: 'Original Dune-inspired alien desert-monolith calligraphy with sweeping baselines & diamond diacritics.',
-    weights: [
-      { label: 'Regular', w: 400 }, { label: 'Bold', w: 700 }
-    ],
-    defaultWeight: 700,
-    downloadZip: 'downloads/Sietch-Script-Free-CC-BY.zip'
-  },
-  {
-    id: 'guild-cipher',
-    name: 'Guild Cipher',
-    category: 'commercial',
-    tags: ['commercial', 'alien'],
-    license: 'Commercial Sci-Fi',
-    price: 45,
-    cover: 'images/dune-alien.png',
-    sample: 'SPACING GUILD',
-    desc: 'Original Dune-inspired orbital alien cipher featuring interlocking rings, meridians, and satellite nodes.',
-    weights: [
-      { label: 'Regular', w: 400 }, { label: 'Bold', w: 700 }
-    ],
-    defaultWeight: 400,
-    downloadZip: null
-  },
-  {
-    id: 'nebula-oblique',
-    name: 'Nebula Oblique',
-    category: 'commercial',
-    tags: ['commercial', 'alien'],
-    license: 'Commercial Sci-Fi',
-    price: 42,
-    cover: 'images/nebula-oblique.png',
-    sample: 'NEBULA OBLIQUE',
-    desc: 'Forward-sheared 11.5° extended sci-fi display typeface built for aerospace branding, title cards, and HUDs.',
-    weights: [
-      { label: 'Light', w: 300 }, { label: 'Regular', w: 400 }, { label: 'Bold', w: 700 }
-    ],
-    defaultWeight: 700,
-    downloadZip: null
-  },
-  {
-    id: 'solaris-serif',
-    name: 'Solaris Serif',
-    category: 'free',
-    tags: ['free'],
-    license: 'SIL OFL 1.1 (Free)',
-    price: 0,
-    cover: 'images/solaris-serif.png',
-    sample: 'SOLARIS SERIF',
-    desc: 'High-contrast architectural slab/razor serif for editorial headlines. Free under SIL Open Font License 1.1.',
-    weights: [
-      { label: 'Regular', w: 400 }, { label: 'Bold', w: 700 }
-    ],
-    defaultWeight: 700,
-    downloadZip: 'downloads/Solaris-Serif-Free-OFL.zip'
+    img: 'images/hero-3.png',
+    pill: 'CAMPAIGN 03 // ARRAKIS & SCI-FI FOUNDRY',
+    title: 'ORIGINAL ALIEN & WORLD-BUILDING SCRIPTS',
+    sub: 'Desert-monolith calligraphy, orbital Spacing-Guild ciphers, and oblique aerospace HUDs.'
   }
 ];
 
@@ -155,10 +27,52 @@ const TIERS = [
 
 const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,:;!?-_/\()[]+=&#@*';
 
+let FONTS = [];
 let cart = [];
-let activeFilter = 'all';
+let activeCategory = 'all';
+let activeLicense = 'all';
+let searchQuery = '';
+let currentSlide = 0;
 
-// Playground setup
+// Hero Carousel
+function setHeroSlide(idx) {
+  currentSlide = idx;
+  const s = HERO_SLIDES[idx];
+  document.getElementById('heroSlideImg').src = s.img;
+  document.getElementById('heroEyebrow').textContent = s.pill;
+  document.getElementById('heroHeadline').textContent = s.title;
+  document.getElementById('heroSub').textContent = s.sub;
+  document.querySelectorAll('.hero-tab').forEach((b, i) => b.classList.toggle('active', i === idx));
+}
+
+document.getElementById('heroTabs').addEventListener('click', (e) => {
+  const btn = e.target.closest('.hero-tab');
+  if (btn) setHeroSlide(Number(btn.dataset.slide));
+});
+
+setInterval(() => setHeroSlide((currentSlide + 1) % HERO_SLIDES.length), 6500);
+
+document.getElementById('heroFreeBtn').addEventListener('click', () => {
+  activeLicense = 'free';
+  document.querySelectorAll('#licenseToggle .lic-btn').forEach(b => b.classList.toggle('active', b.dataset.lic === 'free'));
+  renderCatalog();
+  document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+});
+
+// Inject @font-face rules dynamically for all 50 families
+function injectFontFaces(fonts) {
+  const style = document.createElement('style');
+  const rules = [];
+  fonts.forEach(f => {
+    f.weights.forEach(w => {
+      rules.push(`@font-face { font-family: '${f.name}'; src: url('${w.woff2}') format('woff2'); font-weight: ${w.w}; font-display: swap; }`);
+    });
+  });
+  style.textContent = rules.join('\n');
+  document.head.appendChild(style);
+}
+
+// Type Lab
 const pgFont = document.getElementById('pgFont');
 const pgWeight = document.getElementById('pgWeight');
 const pgSize = document.getElementById('pgSize');
@@ -169,6 +83,7 @@ const pgInput = document.getElementById('pgInput');
 const pgStage = document.getElementById('pgStage');
 
 function initPlayground() {
+  pgFont.innerHTML = '';
   FONTS.forEach(f => {
     const opt = document.createElement('option');
     opt.value = f.id;
@@ -216,20 +131,30 @@ function applyPgStyles() {
   pgInput.style.letterSpacing = `${track}em`;
 }
 
-// Render Catalog
+// Catalog Rendering
 function renderCatalog() {
   const grid = document.getElementById('fontGrid');
   grid.innerHTML = '';
-  const items = FONTS.filter(f => activeFilter === 'all' || f.tags.includes(activeFilter));
-  document.querySelector('[data-filter="all"]').textContent = `All (${FONTS.length})`;
 
-  items.forEach(font => {
+  const filtered = FONTS.filter(f => {
+    const matchCat = activeCategory === 'all' || f.category === activeCategory;
+    const isFree = f.price === 0 && Boolean(f.downloadZip);
+    const matchLic = activeLicense === 'all' || (activeLicense === 'free' ? isFree : !isFree);
+    const q = searchQuery.trim().toLowerCase();
+    const matchQ = !q || f.name.toLowerCase().includes(q) || f.desc.toLowerCase().includes(q) || f.category.includes(q);
+    return matchCat && matchLic && matchQ;
+  });
+
+  document.getElementById('resultCount').textContent = `Showing ${filtered.length} of ${FONTS.length} families`;
+
+  filtered.forEach(font => {
     const card = document.createElement('article');
     card.className = 'font-card';
+    card.dataset.cat = font.category;
 
-    const isFree = font.price === 0 && font.downloadZip;
+    const isFree = font.price === 0 && Boolean(font.downloadZip);
     const badgeClass = isFree ? 'badge-free' : 'badge-paid';
-    const badgeText = isFree ? font.license : `FROM €${font.price}`;
+    const badgeText = isFree ? `${font.license} (FREE)` : `FROM €${font.price}`;
 
     card.innerHTML = `
       <div class="card-cover">
@@ -262,7 +187,6 @@ function renderCatalog() {
       </div>
     `;
 
-    // Weight pills inside card tester
     const liveInput = card.querySelector('.card-live-input');
     card.querySelectorAll('.w-pill').forEach(pill => {
       pill.addEventListener('click', () => {
@@ -272,10 +196,8 @@ function renderCatalog() {
       });
     });
 
-    // Glyph Inspector
     card.querySelector('.inspect-btn').addEventListener('click', () => openGlyphModal(font));
 
-    // Add to Cart (commercial only)
     const addBtn = card.querySelector('.add-cart-btn');
     if (addBtn) {
       addBtn.addEventListener('click', () => {
@@ -292,13 +214,27 @@ function renderCatalog() {
   });
 }
 
-// Filters
-document.getElementById('filterBar').addEventListener('click', (e) => {
-  const btn = e.target.closest('.filter-btn');
+// Filters & Search
+document.getElementById('disciplineBar').addEventListener('click', (e) => {
+  const btn = e.target.closest('.disc-btn');
   if (!btn) return;
-  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.disc-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
-  activeFilter = btn.dataset.filter;
+  activeCategory = btn.dataset.cat;
+  renderCatalog();
+});
+
+document.getElementById('licenseToggle').addEventListener('click', (e) => {
+  const btn = e.target.closest('.lic-btn');
+  if (!btn) return;
+  document.querySelectorAll('.lic-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  activeLicense = btn.dataset.lic;
+  renderCatalog();
+});
+
+document.getElementById('searchInput').addEventListener('input', (e) => {
+  searchQuery = e.target.value;
   renderCatalog();
 });
 
@@ -384,6 +320,13 @@ document.getElementById('checkoutBtn').addEventListener('click', () => {
   renderCart();
 });
 
-initPlayground();
-renderCatalog();
-renderCart();
+// Boot
+fetch('catalog.json')
+  .then(r => r.json())
+  .then(data => {
+    FONTS = data;
+    injectFontFaces(FONTS);
+    initPlayground();
+    renderCatalog();
+    renderCart();
+  });
