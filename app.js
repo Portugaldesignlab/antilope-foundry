@@ -1,21 +1,27 @@
 const HERO_SLIDES = [
   {
+    img: 'images/hero-brand-1.jpg',
+    pill: 'CASE 01 // ANTILOPE STUDIO BRAND IDENTITY',
+    title: 'PRECISION TYPE IN THE REAL WORLD',
+    sub: '60 original typeface families applied across luxury packaging, architectural stationery, and anodized hardware. Mac OTF + PC TTF + Web WOFF2.'
+  },
+  {
+    img: 'images/hero-brand-2.jpg',
+    pill: 'CASE 02 // SOLARIS SERIF & KRONA OCTA',
+    title: 'EDITORIAL BOOKS & ARCHITECTURAL SIGNAGE',
+    sub: 'Debossed high-contrast serif book covers paired with 45-degree chamfered wayfinding plaques.'
+  },
+  {
+    img: 'images/hero-brand-3.jpg',
+    pill: 'CASE 03 // SIETCH, ORUUN & NEBULA',
+    title: 'SCI-FI HARDWARE & ALIEN WORLD-BUILDING',
+    sub: 'Titanium flight cases, monolith plaques, and woven mission patches using our original Dune-inspired & oblique typefaces.'
+  },
+  {
     img: 'images/hero-1.png',
-    pill: 'CAMPAIGN 01 // THE COMPLETE 50-FONT SYSTEM',
-    title: 'PRECISION TYPE FOR TYPOGRAPHERS',
-    sub: '50 original typeface families engineered with optical overshoots, Mac OTF + Windows PC TTF, and instant Web WOFF2 previews.'
-  },
-  {
-    img: 'images/hero-2.png',
-    pill: 'CAMPAIGN 02 // EDITORIAL SERIF & 45° CHAMFER',
-    title: 'ARCHITECTURAL CONTRAST & SIGNAGE',
-    sub: 'From razor-thin high-contrast editorial serifs to heavy 45-degree chamfered industrial wayfinding systems.'
-  },
-  {
-    img: 'images/hero-3.png',
-    pill: 'CAMPAIGN 03 // ARRAKIS & SCI-FI FOUNDRY',
-    title: 'ORIGINAL ALIEN & WORLD-BUILDING SCRIPTS',
-    sub: 'Desert-monolith calligraphy, orbital Spacing-Guild ciphers, and oblique aerospace HUDs.'
+    pill: 'SPECIMEN 04 // 1000 UPM TYPE SYSTEM',
+    title: 'ENGINEERED FOR TYPOGRAPHERS',
+    sub: 'Every family calibrated with +8 optical overshoots, Pan-European Latin-1 accents, and Typography Insight benchmark kerning.'
   }
 ];
 

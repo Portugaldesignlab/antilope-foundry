@@ -70,14 +70,23 @@ main { max-width: 1380px; margin: 0 auto; padding: 28px 28px 96px; }
 /* Hero Marketing Showcase */
 .hero-banner-wrap {
   position: relative; border-radius: 20px; overflow: hidden;
-  border: 1px solid var(--border); background: #0c0c10; min-height: 440px;
+  border: 1px solid var(--border); background: #0c0c10; min-height: 500px;
 }
-.hero-banner-wrap img { width: 100%; height: 480px; object-fit: cover; display: block; opacity: 0.88; }
+.hero-banner-wrap > img { width: 100%; height: 520px; object-fit: cover; display: block; opacity: 0.94; transition: opacity 0.3s ease; }
 .hero-overlay {
   position: absolute; inset: 0;
-  background: linear-gradient(90deg, rgba(9,9,11,0.92) 0%, rgba(9,9,11,0.62) 55%, rgba(9,9,11,0.22) 100%);
+  background: linear-gradient(90deg, rgba(9,9,11,0.92) 0%, rgba(9,9,11,0.58) 52%, rgba(9,9,11,0.14) 100%);
   padding: 36px 42px; display: flex; flex-direction: column; justify-content: space-between;
 }
+.hero-tabs { display: flex; gap: 10px; flex-wrap: wrap; }
+.hero-tab {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: rgba(15,15,20,0.86); color: var(--muted); border: 1px solid var(--border);
+  border-radius: 10px; padding: 6px 12px 6px 6px; font-size: 11.5px; cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+.hero-tab img { width: 44px; height: 28px; object-fit: cover; border-radius: 6px; display: block; }
+.hero-tab.active { background: var(--text); color: #09090b; border-color: var(--text); font-weight: 700; }
 .hero-pill {
   display: inline-block; font-family: 'Tektonik Mono', monospace; font-size: 11px;
   letter-spacing: 0.14em; color: var(--c-sans); background: rgba(216,255,75,0.12);
