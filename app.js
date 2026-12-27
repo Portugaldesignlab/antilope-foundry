@@ -149,14 +149,11 @@ let activeLicense = 'all';
 let searchQuery = '';
 let currentSlide = 0;
 
-// Hero Carousel (19 Running Showcases)
+// Hero Carousel (19 Running Showcases — Minimalist Hairline Bar)
 function initHeroTabs() {
   const container = document.getElementById('heroTabs');
   container.innerHTML = HERO_SLIDES.map((s, i) => `
-    <button type="button" class="hero-tab ${i === 0 ? 'active' : ''}" data-slide="${i}">
-      <img src="${s.img}" alt="" loading="lazy" />
-      <span>${s.label}</span>
-    </button>
+    <button type="button" class="hero-tab ${i === 0 ? 'active' : ''}" data-slide="${i}" title="${s.label}" aria-label="${s.label}"></button>
   `).join('');
 }
 
@@ -168,12 +165,7 @@ function setHeroSlide(idx) {
   document.getElementById('heroHeadline').textContent = s.title;
   document.getElementById('heroSub').textContent = s.sub;
   document.getElementById('heroCounter').textContent = `${String(currentSlide + 1).padStart(2, '0')} / ${HERO_SLIDES.length}`;
-  const tabs = document.querySelectorAll('.hero-tab');
-  tabs.forEach((b, i) => {
-    const active = i === currentSlide;
-    b.classList.toggle('active', active);
-    if (active) b.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
-  });
+  document.querySelectorAll('.hero-tab').forEach((b, i) => b.classList.toggle('active', i === currentSlide));
 }
 
 initHeroTabs();
